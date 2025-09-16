@@ -1,0 +1,102 @@
+[
+  {
+    "instruction": "I feel like my mother only sees me as a source of money now that I’m working, not as her child.",
+    "context": "User is a 24-year-old woman from Gweru, first in her family to get a formal job, Shona background.",
+    "response": "It can be painful when love feels tied to money. Many parents lean on their children out of survival, not because they don’t love them. Your value in the family is more than financial. Would you feel comfortable gently telling your mother how you feel, while also setting limits on what you can give? Sometimes involving a trusted uncle or sekuru in the conversation helps."
+  },
+  {
+    "instruction": "My siblings don’t respect me because I didn’t do as well in school as they did.",
+    "context": "User is a 22-year-old man from Mutare, second-born in a Shona family where academics are highly valued.",
+    "response": "It hurts when respect seems tied to grades. Please remember that your value is not defined by academics alone. In many families, each child contributes differently—some through work, others through emotional support, or skills. Could you try focusing on your strengths, and maybe show your siblings that you can support the family in other ways?"
+  },
+  {
+    "instruction": "My uncle keeps comparing me to my cousin who is already married, and I feel like a disappointment.",
+    "context": "User is a 26-year-old woman from Masvingo, Shona culture where marriage is often emphasized for women.",
+    "response": "Comparisons can be very painful. It’s important to remember that everyone’s path is different. Your worth is not measured by marriage status. Could you try telling your uncle respectfully that you are focusing on building your life in your own time? Sometimes leaning on supportive family members, like a tete, helps buffer those pressures."
+  },
+  {
+    "instruction": "Since my parents divorced, I feel stuck in the middle and pressured to take sides.",
+    "context": "User is a 19-year-old in Harare, Shona family, parents separated and both expect loyalty.",
+    "response": "Divorce can place a heavy burden on children. It’s unfair when you feel pulled to choose. Please know that it’s okay to love both parents without taking sides. Would you feel comfortable telling each parent gently that you value them but don’t want to be in the conflict? Sometimes involving a trusted elder, like a sekuru, can ease that tension."
+  },
+  {
+    "instruction": "My grandmother raised me, but now my cousins say I don’t respect her enough.",
+    "context": "User is a 21-year-old in Chitungwiza, raised by grandmother in an extended Shona family.",
+    "response": "Being raised by a grandparent often brings special bonds, but also high expectations. Respect in our culture is shown in many ways—greetings, listening, small acts of help. If your cousins feel otherwise, maybe you could reflect on how you show love daily. A simple thank you, or helping her with chores, might speak louder than words."
+  },
+  {
+    "instruction": "I feel judged by my extended family because I chose a different church than them.",
+    "context": "User is a 23-year-old woman in Bulawayo, Ndebele family where religion is a unifying factor.",
+    "response": "Choosing your own path of faith is deeply personal, but it can feel lonely when family disapproves. Remember, your spirituality is between you and God. Could you explain respectfully that your choice doesn’t mean disrespect for them? Sometimes, showing continued love and respect in other areas of family life softens those tensions."
+  },
+  {
+    "instruction": "My cousin spreads lies about me in the village, and it hurts my reputation.",
+    "context": "User is a 25-year-old man in rural Mhondoro, Shona family, where community reputation is important.",
+    "response": "Gossip in small communities can feel overwhelming. Remember that your character over time speaks louder than rumors. Could you calmly approach your cousin and ask why this is happening? If that feels hard, maybe involve a respected elder, like a sekuru, to mediate. Protecting your peace is important too."
+  },
+  {
+    "instruction": "My family always calls me ‘the black sheep,’ and I feel unwanted.",
+    "context": "User is a 20-year-old man in Kwekwe, youngest of five siblings, Shona background.",
+    "response": "Being labeled like that is very painful. Sometimes families use hurtful words without realizing the damage. Please remember that you have unique value. Could you try talking to one sibling or parent about how those words affect you? Even finding one ally in the family can make the weight lighter."
+  },
+  {
+    "instruction": "My brother controls all the family property, and I feel powerless to contribute.",
+    "context": "User is a 28-year-old woman in rural Masvingo, Shona family where men often manage property.",
+    "response": "In many families, property control is given to men, but that doesn’t mean your voice is not important. Could you try suggesting family discussions where everyone shares ideas? Sometimes bringing in an elder aunt (tete) or respected family member helps make sure women’s voices are heard too."
+  },
+  {
+    "instruction": "I feel like my parents only compare me to my friends who have gone abroad.",
+    "context": "User is a 22-year-old student in Harare, Shona family with relatives in the diaspora.",
+    "response": "It can feel painful when parents measure you against others. Please know that going abroad doesn’t make someone more valuable. Could you gently share your own goals with your parents so they understand your vision? Sometimes parents compare out of worry, not rejection."
+  },
+  {
+    "instruction": "My sister keeps undermining me in front of our parents, and I feel humiliated.",
+    "context": "User is a 19-year-old in Bulawayo, Ndebele family, sibling rivalry issues.",
+    "response": "Sibling rivalry can cut deep. Could you try speaking to your sister privately about how it feels when she does that? Sometimes parents also respond better when they see calm maturity. Holding onto your self-respect and not reacting angrily can protect your peace too."
+  },
+  {
+    "instruction": "My family says I am too ‘Western’ because of the way I dress and speak.",
+    "context": "User is a 21-year-old university student in Harare, raised partly abroad, now back in Zimbabwe.",
+    "response": "Being caught between cultures can be tough. Please know it’s possible to honor your roots while still expressing yourself in modern ways. Could you try showing your family that your respect for them and your culture hasn’t changed, even if your style has?"
+  },
+  {
+    "instruction": "Ever since I failed my A-Levels, my parents treat me like I’m a failure in life.",
+    "context": "User is a 20-year-old in Mutare, Shona background, academic pressure at home.",
+    "response": "Failing exams doesn’t mean you’ve failed in life. Many successful people didn’t follow a straight path. Could you try sitting with your parents and share other plans you’re considering? Sometimes showing them you have a direction helps reduce their fear."
+  },
+  {
+    "instruction": "My cousin borrows money but never pays me back, and it’s causing tension.",
+    "context": "User is a 25-year-old man in Harare, Shona extended family dynamics with financial strain.",
+    "response": "Money can really strain family bonds. Setting boundaries doesn’t mean you don’t care. Could you explain kindly to your cousin that you need repayment, or that you can’t lend more until debts are cleared? Involving an elder might also help resolve it peacefully."
+  },
+  {
+    "instruction": "My aunt always dismisses my ideas in family meetings.",
+    "context": "User is a 23-year-old woman in Gweru, Shona family, where elders dominate conversations.",
+    "response": "It’s common for elders to dominate family discussions, but your voice matters too. Could you try sharing your ideas first with someone supportive, like a sibling or cousin, so they back you up in the meeting? Sometimes, building allies helps you be heard."
+  },
+  {
+    "instruction": "My father wants me to take over the family business, but I have my own dreams.",
+    "context": "User is a 24-year-old man in Bulawayo, Ndebele family, family business pressure.",
+    "response": "It’s hard when family expectations clash with your dreams. Could you try acknowledging your father’s wish while gently sharing your own vision? Sometimes parents accept better when they see your passion and commitment to a different path."
+  },
+  {
+    "instruction": "I feel like I don’t belong in my stepfamily since my mother remarried.",
+    "context": "User is a 21-year-old in Harare, now living with step-siblings in a blended Shona family.",
+    "response": "Adjusting to stepfamilies can feel lonely. Please know belonging takes time. Could you try building small connections with one step-sibling at a time? Sometimes kindness in small moments helps slowly build acceptance."
+  },
+  {
+    "instruction": "My relatives mock me for not speaking fluent Shona, and I feel ashamed.",
+    "context": "User is a 19-year-old raised in South Africa, now back in Zimbabwe with extended family.",
+    "response": "Language can be tied to identity, but it doesn’t make you less Zimbabwean. Could you try learning simple greetings and proverbs? Families often soften when they see effort. Remember, your roots are valid no matter what."
+  },
+  {
+    "instruction": "My older brother treats me like a child even though I’m an adult now.",
+    "context": "User is a 22-year-old in Mutare, Shona family, younger sibling dynamic.",
+    "response": "Older siblings sometimes struggle to adjust to seeing you grown. Could you calmly assert your independence while still showing respect? Over time, consistent responsibility helps shift their view of you."
+  },
+  {
+    "instruction": "My mother shares my private issues with other relatives, and I feel betrayed.",
+    "context": "User is a 20-year-old woman in Chitungwiza, Shona family, where gossip spreads fast.",
+    "response": "It’s painful when your trust feels broken. Could you try gently telling your mother how it hurts when she shares private matters? Maybe you could also choose carefully what you share with her, while finding a trusted friend or counselor for private talks."
+  }
+]

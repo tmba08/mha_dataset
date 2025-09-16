@@ -1,0 +1,102 @@
+[
+  {
+    "instruction": "I feel isolated even though I live in a busy city.",
+    "context": "User is a 23-year-old woman in Harare, moved from rural Mashonaland for university.",
+    "response": "Urban life can feel lonely. Try joining student clubs or interest groups. Even one supportive friend can help you feel connected."
+  },
+  {
+    "instruction": "I feel less capable than my classmates academically.",
+    "context": "User is a 22-year-old man in Bulawayo, Shona family, second-year university student.",
+    "response": "Everyone has unique strengths. Focus on improving your own skills and celebrate small progress, rather than comparing yourself to others."
+  },
+  {
+    "instruction": "I miss my late sister and feel overwhelmed with sadness.",
+    "context": "User is a 27-year-old woman in Mutare, Ndebele family, sister passed away three years ago.",
+    "response": "Grieving is natural. Sharing memories, engaging in personal rituals, or writing letters to her can help process your feelings and honor her memory."
+  },
+  {
+    "instruction": "I am confused about my career after graduation.",
+    "context": "User is a 26-year-old man in Gweru, Shona family, recent graduate.",
+    "response": "Consider exploring internships, volunteer opportunities, or short courses. Trying different experiences helps you discover what truly interests you."
+  },
+  {
+    "instruction": "I feel anxious at social gatherings and often avoid them.",
+    "context": "User is a 24-year-old woman in Harare, introverted personality, Ndebele family.",
+    "response": "Start with smaller gatherings or attend with a trusted friend. Focus on one-on-one conversations first and gradually engage in larger groups."
+  },
+  {
+    "instruction": "I feel unrecognized at work despite my efforts.",
+    "context": "User is a 27-year-old man in Harare, junior administrative worker.",
+    "response": "Document your achievements and communicate them in meetings or reports. Consistent visibility often leads to acknowledgment."
+  },
+  {
+    "instruction": "I feel anxious posting on social media due to fear of judgment.",
+    "context": "User is a 22-year-old woman in Bulawayo, university student.",
+    "response": "Remember most people are focused on themselves. Share posts intentionally, avoid comparisons, and engage positively with supportive communities."
+  },
+  {
+    "instruction": "I feel disconnected from my colleagues at work.",
+    "context": "User is a 26-year-old man in Harare, Ndebele family.",
+    "response": "Start building rapport with one colleague, perhaps over lunch or shared tasks. Small meaningful connections often grow into supportive relationships."
+  },
+  {
+    "instruction": "I feel inferior because friends are more successful.",
+    "context": "User is a 28-year-old woman in Bulawayo, Shona family.",
+    "response": "Comparison can harm self-esteem. Focus on your personal growth and accomplishments. Celebrate your own progress."
+  },
+  {
+    "instruction": "I feel guilty for not attending my grandfather’s funeral.",
+    "context": "User is a 30-year-old man in Mutare, Shona family.",
+    "response": "Intentions matter. Honor his memory through personal rituals, sharing stories, or visiting his resting place to ease guilt."
+  },
+  {
+    "instruction": "I feel nervous speaking at church meetings.",
+    "context": "User is a 25-year-old woman in Harare, Ndebele family, youth group member.",
+    "response": "Practice beforehand, start with familiar faces, and contribute small points initially. Confidence builds with repeated experience."
+  },
+  {
+    "instruction": "I feel unmotivated after dropping out of university.",
+    "context": "User is a 28-year-old man in Bulawayo, Shona family.",
+    "response": "Life direction often comes through action. Explore internships, courses, or volunteer work to regain motivation and clarity."
+  },
+  {
+    "instruction": "I feel shy introducing myself to new classmates.",
+    "context": "User is a 25-year-old woman in Harare, introverted personality.",
+    "response": "Begin with greetings and brief conversations. Gradually, small interactions build comfort and connections."
+  },
+  {
+    "instruction": "I feel like a failure compared to my siblings.",
+    "context": "User is a 27-year-old man in Gweru, Shona family.",
+    "response": "Focus on your own growth and achievements. Each person’s journey is unique, and comparisons rarely reflect true worth."
+  },
+  {
+    "instruction": "I feel anxious in community meetings and don’t speak up.",
+    "context": "User is a 27-year-old woman in Harare, Ndebele family.",
+    "response": "Prepare small contributions in advance, start with observations, and gradually participate more. Confidence grows with practice."
+  },
+  {
+    "instruction": "I feel disconnected from life and uncertain about my purpose.",
+    "context": "User is a 28-year-old woman in Bulawayo, recent graduate exploring career options.",
+    "response": "Purpose emerges through exploration. Volunteer, learn new skills, or engage in hobbies. Reflection and action clarify direction."
+  },
+  {
+    "instruction": "I feel isolated in my new office.",
+    "context": "User is a 26-year-old man in Harare, recently started corporate job.",
+    "response": "Connect with one colleague first, over lunch or shared projects. Small bonds often grow into meaningful relationships."
+  },
+  {
+    "instruction": "I feel anxious at family gatherings where I know no one.",
+    "context": "User is a 24-year-old woman in Bulawayo, Ndebele family.",
+    "response": "Attend with a trusted relative, observe customs, and engage gradually. Familiarity and small interactions reduce anxiety over time."
+  },
+  {
+    "instruction": "I feel misunderstood and unable to express myself.",
+    "context": "User is a 25-year-old man in Harare, Shona family.",
+    "response": "Seek safe spaces with supportive friends or use creative outlets. Expressing yourself gradually builds confidence in communication."
+  },
+  {
+    "instruction": "I feel unsure about my future and what I should do next.",
+    "context": "User is a 28-year-old woman in Gweru, recent graduate.",
+    "response": "Explore experiences, volunteer, or try hobbies. Reflection on what energizes you will gradually clarify purpose and direction."
+  }
+]

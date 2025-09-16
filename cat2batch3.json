@@ -1,0 +1,102 @@
+[
+  {
+    "instruction": "I feel useless because after years of searching, I still can’t find formal employment.",
+    "context": "User is a 29-year-old man in Mutare, living with extended family.",
+    "response": "That must be incredibly frustrating. Please remember, being unemployed does not mean you are useless. Many people in Zimbabwe are in the same position due to limited opportunities. Could you explore small hustles or community projects in the meantime? Sometimes the path to stability comes from unexpected places."
+  },
+  {
+    "instruction": "My friends laugh because I’m still doing piece jobs while they wear suits to offices.",
+    "context": "User is a 24-year-old man in Chitungwiza, doing construction piecework.",
+    "response": "I hear how painful that must feel. What matters is that you’re working hard with the opportunities available. Every hustle has dignity. Could you try reminding yourself that many successful people started with small, humble jobs? This does not define your future forever."
+  },
+  {
+    "instruction": "I feel like I’m only alive to pay school fees for my siblings, nothing else.",
+    "context": "User is a 26-year-old woman in Gweru, eldest child, working as a cashier.",
+    "response": "That pressure is real and heavy. It shows your love and responsibility, but it can also feel like you’ve lost yourself. Could you try setting aside even small time or money just for your personal growth? Your dreams are important too, not only your family’s needs."
+  },
+  {
+    "instruction": "At work, my boss shouts at us in front of customers, and it makes me dread going every day.",
+    "context": "User is a 31-year-old man in Harare, shop attendant.",
+    "response": "Being humiliated like that is very hard. It doesn’t mean you are less worthy. Could you try focusing on what you can control—your dignity, your calmness—and quietly explore other opportunities? You deserve respect in the workplace."
+  },
+  {
+    "instruction": "I regret not going to university. Now I feel like I’ll never earn enough.",
+    "context": "User is a 27-year-old man in Bulawayo, working as a kombi conductor.",
+    "response": "It’s understandable to feel regret, but please know that many people succeed without university degrees. Skills, consistency, and determination also open doors. Could you explore training courses, or even saving toward a trade? It’s not too late to build a different future."
+  },
+  {
+    "instruction": "My salary comes late every month, and I can’t keep up with rent and food.",
+    "context": "User is a 34-year-old woman in Harare, single mother of two.",
+    "response": "That instability is exhausting. It’s not your fault—delayed salaries are a common problem right now. Could you speak with your landlord about your situation, or look into small side income to cushion yourself? Remember, surviving in this system already shows your strength."
+  },
+  {
+    "instruction": "Even though I’m employed, my relatives in the rural areas expect me to send money constantly.",
+    "context": "User is a 30-year-old man in Masvingo, working as a bank teller.",
+    "response": "That pressure is known as black tax, and it’s a very real weight. It’s okay to set limits and explain that you cannot meet every request. Supporting family is important, but your own stability is too. Could you try setting a fixed amount you can afford, so expectations are clear?"
+  },
+  {
+    "instruction": "I feel like I’m wasting my talent because I’m stuck in a job that doesn’t use my skills.",
+    "context": "User is a 25-year-old woman in Harare, degree in media but working as a receptionist.",
+    "response": "That’s a valid frustration. Your job doesn’t erase your talent—it’s just one step along the way. Could you try practicing your media skills on the side, through freelancing or personal projects? That way, you keep your passion alive while waiting for better opportunities."
+  },
+  {
+    "instruction": "I sometimes cry at night because I can’t provide the lifestyle my children see on TV.",
+    "context": "User is a 33-year-old man in Gweru, father of two, working as a mechanic.",
+    "response": "Your children don’t need luxury to feel loved—they need your presence, care, and guidance. It’s natural to want more for them, but please remember that your effort already shows love. Could you try focusing on teaching them values beyond money, like resilience and kindness? Those lessons are priceless."
+  },
+  {
+    "instruction": "I’m tired of applying for jobs and never hearing back.",
+    "context": "User is a 22-year-old woman in Mutoko, recent high school graduate.",
+    "response": "That silence is discouraging, and it’s okay to feel worn out. Could you try broadening your search to include apprenticeships or short training programs? Sometimes different doors open outside of the formal job market. Your persistence will pay off."
+  },
+  {
+    "instruction": "I want to quit my job because the stress is too much, but I’m scared of being unemployed.",
+    "context": "User is a 28-year-old man in Harare, working in hospitality.",
+    "response": "That’s a difficult position to be in. It may help to look for new opportunities before resigning, so you don’t put yourself under financial strain. Meanwhile, could you try coping strategies—like taking breaks, deep breathing, or sharing with trusted friends—to ease the stress while you search?"
+  },
+  {
+    "instruction": "My relatives think I’m rich just because I live in town, but I also struggle.",
+    "context": "User is a 32-year-old woman in Harare, working as a secretary.",
+    "response": "This is a common misconception—people assume life in town means wealth. You are allowed to explain that you also face expenses and limits. Sharing your reality gently may help reduce the pressure. You’re not being selfish—you’re being honest."
+  },
+  {
+    "instruction": "Even though I earn a salary, I can’t save anything. It all disappears on bills.",
+    "context": "User is a 29-year-old man in Bulawayo, junior teacher.",
+    "response": "Many people are experiencing the same struggle. Saving feels impossible in this economy, but even small amounts can make a difference over time. Could you try setting aside a fixed tiny portion, even if it’s just a dollar or two? The habit matters more than the amount."
+  },
+  {
+    "instruction": "I feel ashamed that my wife earns more than me.",
+    "context": "User is a 35-year-old man in Harare, working as a driver.",
+    "response": "It’s natural to feel challenged by traditional gender roles, but please remember, a partnership is about teamwork, not competition. Your worth is not measured against your wife’s salary. Could you try reframing it as a strength—that together you’re building more security for the family?"
+  },
+  {
+    "instruction": "I want to pursue my passion in music, but my family says it’s not a real career.",
+    "context": "User is a 21-year-old man in Chitungwiza, aspiring musician.",
+    "response": "It’s hard when your dreams aren’t supported. Music is a real form of work, though it may take time to bring income. Could you try balancing both—pursuing your music while also finding something stable for now? This way, you honor your passion without losing security."
+  },
+  {
+    "instruction": "I can’t keep up with the rising cost of living. Every month feels like a struggle.",
+    "context": "User is a 30-year-old woman in Harare, working as a nurse.",
+    "response": "You are not alone—many people are finding it hard to stretch their salaries. It may help to prioritize essentials first, and cut back on extras where possible. Even small budgeting changes can reduce the pressure. You’re doing your best in very tough circumstances."
+  },
+  {
+    "instruction": "I feel like I’ll never reach the level of success my father expects of me.",
+    "context": "User is a 27-year-old man in Masvingo, working as a junior accountant.",
+    "response": "Parental expectations can be very heavy. It’s important to remember that your path is your own. Could you try having an open conversation with your father about what success means to you personally? Your worth is not limited to his definition."
+  },
+  {
+    "instruction": "I want to start a side hustle, but I’m scared it will fail and people will laugh at me.",
+    "context": "User is a 25-year-old woman in Harare, office assistant.",
+    "response": "That fear is common, especially when people around us can be quick to judge. But trying and learning is not failure—it’s growth. Could you start small, testing your idea quietly before expanding? That way, you build confidence while reducing risk."
+  },
+  {
+    "instruction": "I hate my job, but I stay because it’s the only way to support my family.",
+    "context": "User is a 34-year-old man in Bulawayo, working as a security guard.",
+    "response": "It’s tough to feel trapped. Please remember, staying for your family shows great love, but your feelings still matter. Could you try exploring other options gradually, even if it takes time? Hope for change can help lighten the burden of today."
+  },
+  {
+    "instruction": "My cousin in the UK sends money home, and now everyone compares me to him.",
+    "context": "User is a 28-year-old man in Zvishavane, working at a mine.",
+    "response": "Comparisons like that can be very discouraging. It’s important to remind yourself that your cousin’s path is different—it doesn’t make yours less valuable. Could you try affirming your own contributions, however small, and remembering that every effort for your family counts?"
+  }
+]

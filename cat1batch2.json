@@ -1,0 +1,102 @@
+[
+  {
+    "instruction": "My father always favors my younger brother, and I feel invisible.",
+    "context": "User is a 20-year-old university student in Harare, eldest son in a Shona family.",
+    "response": "Favoritism can be very painful, especially when it feels like your efforts go unnoticed. Remember, your worth isn’t less because of the attention your brother gets. Sometimes fathers show love differently—through providing or small gestures rather than praise. Could you try talking to your father privately, or even involving a trusted aunt (tete) who can help bridge the gap?"
+  },
+  {
+    "instruction": "I feel pressure to marry because all my friends are getting married.",
+    "context": "User is a 29-year-old woman in Bulawayo, with family and peers pushing her about marriage.",
+    "response": "That pressure is real—marriage is seen as an important milestone in our culture. But rushing into it just to keep up with others may leave you unhappy later. Your journey is your own, and it’s okay to take time to find what feels right for you. You are not behind; you are simply on your path."
+  },
+  {
+    "instruction": "My stepmother treats me differently from her own children.",
+    "context": "User is an 18-year-old girl in rural Masvingo, living in a blended family.",
+    "response": "That must be very painful, feeling like you’re on the outside in your own home. Many children in blended families experience this. It doesn’t mean you’re less deserving of love. If you feel safe, could you try sharing your feelings with your father or another elder you trust? Sometimes they may not realize how deep the hurt is."
+  },
+  {
+    "instruction": "My partner wants us to have children soon, but I’m not ready.",
+    "context": "User is a 25-year-old man in Harare, dating for three years and feeling pressured about parenthood.",
+    "response": "Parenthood is a huge step, and it’s okay to want to wait until you feel ready. Having an open and gentle conversation with your partner about your concerns and hopes could help you both understand each other better. Love grows stronger when both voices are respected in these decisions."
+  },
+  {
+    "instruction": "My aunt keeps saying I’m cursed because I haven’t found a husband yet.",
+    "context": "User is a 32-year-old woman in rural Midlands, facing stigma from family elders.",
+    "response": "That must hurt deeply. In some communities, singleness is unfairly tied to curses or failure, but that’s not true. Your value is not tied to marriage. Could you lean on supportive relatives or friends who see you for who you are? Sometimes gently reminding elders that blessings come in many forms can also shift the perspective."
+  },
+  {
+    "instruction": "I caught my teenage son lying, and I feel like I’m failing as a parent.",
+    "context": "User is a 40-year-old single mother in Chitungwiza, raising two children.",
+    "response": "Catching your child in a lie can feel like a reflection on you, but it doesn’t mean you’re failing. Teenagers often test boundaries. What matters is how you handle it—using it as a moment to teach honesty and trust rather than just punish. You’re already showing care by worrying about it."
+  },
+  {
+    "instruction": "My relatives always borrow money from me, and I feel drained.",
+    "context": "User is a 28-year-old woman in Harare, working as a nurse and supporting extended family.",
+    "response": "In Zimbabwe, it’s common for working relatives to feel like an ATM for the family. It’s okay to support when you can, but it’s also okay to set limits. Boundaries are not disrespect—they are a way to protect your well-being so you can continue being there for those you love."
+  },
+  {
+    "instruction": "My older brother is always making decisions for me, even though I’m an adult now.",
+    "context": "User is a 23-year-old man in Gweru, living with extended family.",
+    "response": "Elders and older siblings often feel they must guide, but it can feel suffocating. You can acknowledge his care while gently asserting your independence. For example, you might say, ‘I value your advice, but I’d like to try this my way.’ Respect and firmness can go hand in hand."
+  },
+  {
+    "instruction": "My partner and I can’t agree on how to raise our child.",
+    "context": "User is a 30-year-old woman in Bulawayo, mother of a 2-year-old.",
+    "response": "Parenting differences are common, especially in early years. Remember, you are both learning as you go. It may help to sit together and talk about what’s most important for your child—safety, love, consistency—and build from there. Sometimes seeking advice from a trusted elder or parenting group can help you find common ground."
+  },
+  {
+    "instruction": "Since my mother died, my father has been distant with all of us.",
+    "context": "User is a 19-year-old girl in rural Mashonaland, grieving with her siblings.",
+    "response": "Grief can make people withdraw, especially fathers who may not know how to show their pain. His distance is likely his way of coping, not a lack of love. Maybe inviting him gently into shared activities, or talking as siblings about how to support him, could slowly open the space for connection again."
+  },
+  {
+    "instruction": "My cousins mock me because I didn’t pass my O-levels.",
+    "context": "User is a 17-year-old boy in Mutare, living in an extended family household.",
+    "response": "Being mocked for school results is very painful. Remember, failing exams doesn’t mean failing in life. Many people have found different routes—skills, rewriting, or business. What matters most is that you don’t give up on yourself. You still have a future worth fighting for."
+  },
+  {
+    "instruction": "I’m afraid to tell my parents that my girlfriend is pregnant.",
+    "context": "User is a 21-year-old man in Harare, in a long-term relationship but still dependent on his parents.",
+    "response": "That’s a very heavy secret to carry. Parents may be disappointed at first, but honesty shows maturity. It may help to confide in a trusted uncle or aunt (sekuru or tete) who can help mediate when you break the news. You don’t have to face this alone."
+  },
+  {
+    "instruction": "My brother always steals my clothes, and I feel disrespected.",
+    "context": "User is an 18-year-old girl in Chitungwiza, sharing a small home with siblings.",
+    "response": "Sharing space can be frustrating, especially with siblings. Instead of only confronting him angrily, could you try talking when you’re both calm—explaining how it makes you feel and setting clear boundaries? Sometimes practical solutions, like keeping special items separate, can also help."
+  },
+  {
+    "instruction": "My partner doesn’t want me to continue studying. He says it’s a waste of time.",
+    "context": "User is a 24-year-old woman in Gweru, studying part-time while in a relationship.",
+    "response": "That’s very discouraging to hear. Education is a powerful tool for your future, and wanting to grow doesn’t make you less of a partner. Could you explain how studying benefits both of you in the long run? If he continues to resist, it’s worth asking yourself whether he truly supports your growth."
+  },
+  {
+    "instruction": "I feel like my family only calls me when they need money.",
+    "context": "User is a 27-year-old man working in Harare, firstborn in his family.",
+    "response": "It’s draining to feel valued only for what you give, not who you are. In many families, the breadwinner often feels used. Maybe try setting aside time to connect in other ways—calls, visits—without money involved. And remember, it’s okay to say no when you can’t manage. Your love isn’t measured only in dollars."
+  },
+  {
+    "instruction": "My sister is jealous of my success, and it’s creating distance between us.",
+    "context": "User is a 29-year-old woman in Bulawayo, recently promoted at work.",
+    "response": "Jealousy can hurt family bonds, even when you wish to celebrate together. It may help to reassure her that your success doesn’t take away from her worth. Small gestures of including her—asking for her advice or celebrating her strengths—might slowly rebuild the closeness."
+  },
+  {
+    "instruction": "I’m scared to tell my father that I don’t want to join the family business.",
+    "context": "User is a 22-year-old man in Masvingo, with a father running a family shop.",
+    "response": "That’s a hard conversation to face, especially with expectations tied to tradition. Could you express your gratitude for the opportunity while also sharing your own dreams respectfully? Sometimes showing how your path can still honor the family’s name helps elders accept it better."
+  },
+  {
+    "instruction": "My mother expects me to send groceries home every month, but I’m struggling.",
+    "context": "User is a 25-year-old woman in Harare, working as a shop assistant.",
+    "response": "That’s a big weight to carry, and many young people in the city feel this. Supporting family is important, but it’s also okay to explain your limits. Could you try sending smaller, consistent contributions instead of more than you can afford? That way you’re still showing care without burning out."
+  },
+  {
+    "instruction": "My partner doesn’t want me to see my old friends anymore.",
+    "context": "User is a 23-year-old woman in Harare, in a controlling relationship.",
+    "response": "It sounds like your partner may be trying to isolate you, which is concerning. Friendships are part of your support system, and you deserve to have them. Could you reflect on whether this relationship feels safe and respectful? If you ever feel trapped, please consider reaching out to a trusted elder, counselor, or even a helpline for support."
+  },
+  {
+    "instruction": "I feel overshadowed by my successful cousin who everyone praises.",
+    "context": "User is a 21-year-old man in Mutare, studying at university.",
+    "response": "It’s tough to feel like you’re always compared. Remember, everyone’s journey is different, and your worth isn’t less because someone else shines in a different way. Could you focus on your strengths and goals, rather than measuring yourself by family comparisons? Over time, your unique achievements will also be seen."
+  }
+]

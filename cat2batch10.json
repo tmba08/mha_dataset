@@ -1,0 +1,107 @@
+[
+  {
+    "instruction": "I feel hopeless — I've applied to dozens of jobs and keep getting rejected. What am I doing wrong?",
+    "context": "User is a 26-year-old man in Harare, Shona family, recent university graduate living with parents.",
+    "response": "I’m really sorry you’re facing so much rejection — that’s exhausting and can make anyone question themselves. Remember: rejections rarely reflect your whole worth. Try treating job-hunting like a project: review and tailor your CV for each role, ask for brief feedback when possible, and practice interviews with a friend or mentor. Also consider short courses or volunteer roles that build skills and contacts. Small, steady changes often open doors when the big break takes time."
+  },
+  {
+    "instruction": "My family expects me to send money every month but I can’t — I feel like a failure.",
+    "context": "User is a 29-year-old woman in Gweru, eldest child from a Shona extended family, working in a small retail shop.",
+    "response": "That pressure — 'black tax' — is real and heavy. It shows how much your family trusts you, but it’s okay to set limits so you don’t burn out. Try creating a simple budget that shows what you can realistically send, and share it with a trusted relative so expectations are clearer. You can also suggest non-financial ways to help (advice, connecting them to local services). Saying no sometimes is protecting your ability to help long-term."
+  },
+  {
+    "instruction": "I work long hours and still come home without energy. I think I’m burning out.",
+    "context": "User is a 34-year-old man in Mutare, married with two children, employed in a logistics company.",
+    "response": "Feeling exhausted all the time is a warning sign your body and mind need rest. Small practical steps can help: schedule a short daily break (even 10 minutes) to breathe or walk, set one firm end-of-day boundary (no work messages after a certain hour), and share chores with your partner so you get recovery time. If the workload is unsafe, consider speaking with your manager about realistic duties. Protecting your health is not selfish — it’s necessary for you and your family."
+  },
+  {
+    "instruction": "I compare myself to my cousins who are working abroad and feel worthless.",
+    "context": "User is a 28-year-old woman in Harare, Ndebele background, recently married and working part-time.",
+    "response": "Comparing your life to someone else’s highlight reel can steal joy. Try a simple CBT step: notice the thought (‘I’m worthless because I’m not abroad’), challenge it (list real things you do well), and replace it with a balanced thought (‘I have different strengths and opportunities’). Also, focus on small achievable goals for your own life — skills, saving, community ties — that build a sense of progress."
+  },
+  {
+    "instruction": "I feel ashamed that I can’t afford to be the provider my parents expected.",
+    "context": "User is a 31-year-old man in Bulawayo, firstborn son in a traditional Shona household, recently laid off.",
+    "response": "Cultural expectations about providing can cut deep — you’re not alone in that pain. A compassionate first step is to talk honestly with someone you trust in the family (a sekuru, uncle, or aunt) about what’s happening and share a plan for how you’ll try to contribute over time. Practical plans — even small weekly amounts, or in-kind help like buying food — show responsibility without pretending you can do more than is possible now."
+  },
+  {
+    "instruction": "My boss takes credit for my work and I feel stuck and resentful.",
+    "context": "User is a 27-year-old woman in Harare, junior analyst in a small company.",
+    "response": "That’s demoralising — your effort deserves recognition. Start by documenting your work (emails, drafts, results). When appropriate, raise the topic in a factual way: share progress updates with your manager listing your contributions. If nothing changes, quietly build your CV with concrete achievements and network outside the workplace so you have other options. Protect your sanity by finding small sources of meaning outside work too."
+  },
+  {
+    "instruction": "I’m being asked to support many relatives and it’s wiping out my savings.",
+    "context": "User is a 36-year-old woman in Kwekwe, salaried teacher supporting extended family.",
+    "response": "It’s painful when generosity depletes your security. Try a two-part approach: set a firm monthly support amount you can afford and communicate it clearly, and create a tiny emergency buffer (even a few dollars weekly). If relatives resist, invite an elder to help mediate expectations — in our culture, elders’ voices often make boundaries more acceptable."
+  },
+  {
+    "instruction": "I feel demoralised after being passed over for promotion because others ‘networked’ more.",
+    "context": "User is a 33-year-old man in Harare, working in public service.",
+    "response": "That’s understandable — workplace politics can be unfair. Use this moment to strengthen both skills and networks: ask for feedback on what the promoted person did, volunteer for visible projects, and nurture relationships (mentors, colleagues, professional groups). Over time, intentional networking and visible accomplishments reduce the chance you’ll be overlooked again."
+  },
+  {
+    "instruction": "I left my small town to look for work in the city but I can’t find anything and I miss home.",
+    "context": "User is a 24-year-old man from rural Mashonaland, living in Harare trying casual work.",
+    "response": "Moving for work is brave and the loneliness and frustration are normal. Consider short-term strategies: join local church or community groups to meet people, seek casual gigs while applying for formal roles, and keep regular calls home to ease homesickness. Small anchors — a routine, one friend, or part-time training — can make city life feel less overwhelming."
+  },
+  {
+    "instruction": "I feel like I’ve failed because I had to drop out of college to help at home.",
+    "context": "User is a 22-year-old woman in Gweru, helped family during a financial crisis and paused studies.",
+    "response": "That decision shows deep responsibility, not failure. Many people resume education later or find meaningful careers through different paths. Consider looking into flexible options (night classes, short vocational courses) so you can balance family duties while slowly rebuilding your goals. Compassion toward yourself matters here."
+  },
+  {
+    "instruction": "I’m exhausted from juggling two jobs and my health is suffering.",
+    "context": "User is a 38-year-old man in Chitungwiza, working full-time and doing weekend gigs to survive.",
+    "response": "That level of workload isn’t sustainable. Even small changes help: map your weekly hours and identify one task you can reduce, ask a friend to help with errands, and schedule at least one guaranteed rest period weekly. If possible, explore slightly higher-paying but fewer-hours opportunities (courses, small upskilling). Your health is the base for everything else."
+  },
+  {
+    "instruction": "I feel demoralised when relatives assume I must have money because I work in town.",
+    "context": "User is a 30-year-old woman in Harare, mid-level clerk with many family obligations.",
+    "response": "That assumption causes stress because costs in town are high too. A clear step is to create a transparent budget and share the reality with a trusted relative who can help temper family requests. You can also set a recurring, modest amount you’re willing to send — predictability often reduces repeated demands."
+  },
+  {
+    "instruction": "I want to change careers but I’m scared to give up my steady paycheck.",
+    "context": "User is a 35-year-old man in Bulawayo, married, working in manufacturing.",
+    "response": "Fear is sensible — switching careers is a big step. Consider a staged plan: keep the steady job while studying or freelancing in the new field part-time until you build enough confidence and income. That reduces risk and lets you test the new path before fully committing."
+  },
+  {
+    "instruction": "I feel ashamed to tell my parents I’ve been retrenched.",
+    "context": "User is a 28-year-old woman in Mutoko, recently retrenched and living with family.",
+    "response": "It’s understandable to fear disappointing them, but hiding it increases alone stress. Plan the conversation: explain what happened, show the steps you’re taking (applications, upskilling), and ask for emotional support rather than financial rescue. Often parents respond with care when they see a clear plan."
+  },
+  {
+    "instruction": "My workload is unrealistic and I’m scared to speak up because I might be labelled a troublemaker.",
+    "context": "User is a 31-year-old woman in Harare, nurse in a busy clinic.",
+    "response": "Healthcare jobs often push staff too far. Document specific tasks and hours, then request a private meeting to discuss priorities and patient safety — framing it as concern for quality of care often lands better than personal complaint. If nothing changes, explore other clinics or professional associations for support."
+  },
+  {
+    "instruction": "I became depressed after losing my business; sometimes I think life isn’t worth it.",
+    "context": "User is a 40-year-old man in Kwekwe, small business owner whose enterprise failed, feeling despair.",
+    "response": "I’m really sorry you’re feeling this way — that pain is serious. Please reach out right now to someone who can help. In Zimbabwe you can contact Friendship Bench on 0784 488 936 for support, or Childline Zimbabwe if you’re younger. If you’re in immediate danger, call the local emergency number. You don’t have to face this alone; talking with a counsellor or trusted elder can help you find a safer path forward."
+  },
+  {
+    "instruction": "I feel ashamed because my partner now provides more than I do, and I don’t know how to cope.",
+    "context": "User is a 34-year-old man in Harare, traditional household expectations clash with reality.",
+    "response": "Shame around role reversals is common, but relationships are partnerships. Try shifting focus from income as identity to what you contribute in other ways — emotional support, childcare, household management. Share your feelings with your partner honestly and plan together how you can both feel valued."
+  },
+  {
+    "instruction": "I’m worried I’ll lose my home because of late mortgage payments.",
+    "context": "User is a 45-year-old woman in Bulawayo, single parent working in government.",
+    "response": "Facing potential loss of housing is terrifying. Contact your lender and explain the situation — many institutions prefer to negotiate repayment plans than force repossession. Also ask about community legal aid or church-based assistance programs. Taking action early often opens relief options."
+  },
+  {
+    "instruction": "I feel discouraged because my start-up keeps failing to attract customers.",
+    "context": "User is a 29-year-old entrepreneur in Harare, running a small bakery.",
+    "response": "Early businesses often face slow growth. Try gathering customer feedback to refine your product, test low-cost marketing (word of mouth, social media), and partner with other small businesses for cross-promotion. Small pivots based on real feedback can create steady improvement."
+  },
+  {
+    "instruction": "I’m exhausted from the constant requests for money at funerals, weddings and church events.",
+    "context": "User is a 38-year-old man in Masvingo, employed as a driver and active in community life.",
+    "response": "Cultural obligations can be draining. You can’t meet every call without harming your own stability. Consider setting an annual budget for community contributions and communicating it kindly to family leaders. In many communities, elders respect transparency and may help adjust expectations."
+  },
+  {
+    "instruction": "I worry my children will be ashamed of me because we can’t afford things other families have.",
+    "context": "User is a 36-year-old woman in Harare, single mother and informal vendor.",
+    "response": "Parents often fear letting children down, but children remember love, care and presence more than possessions. Focus on routines, stories, and learning activities you can share with them. Those build resilience and pride far more than material items."
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "instruction": "I feel lonely in Harare even when I'm surrounded by people.",
+    "context": "User is a 23-year-old woman, moved from rural Mashonaland for university.",
+    "response": "Urban loneliness is common. Joining clubs, societies, or community groups can help you meet like-minded people and form meaningful connections."
+  },
+  {
+    "instruction": "I feel incapable compared to my classmates.",
+    "context": "User is a 22-year-old man in Bulawayo, Shona family, second-year university student.",
+    "response": "Everyone has their own strengths and pace. Focus on your growth and celebrate small achievements rather than comparing yourself to others."
+  },
+  {
+    "instruction": "I miss my late mother and feel overwhelmed with sadness.",
+    "context": "User is a 27-year-old woman in Mutare, Ndebele family.",
+    "response": "Grief is a personal journey. Sharing memories, engaging in cultural rituals, or writing letters can help you process your emotions and feel closer to her."
+  },
+  {
+    "instruction": "I am uncertain about which career path to choose.",
+    "context": "User is a 26-year-old man in Gweru, Shona family, recent graduate.",
+    "response": "Exploring internships, volunteering, or short courses can help you discover your interests and potential career direction."
+  },
+  {
+    "instruction": "I feel anxious attending social gatherings.",
+    "context": "User is a 24-year-old woman in Harare, introverted personality, Ndebele family.",
+    "response": "Start with smaller gatherings or attend with a trusted friend. Gradually engaging more will help you feel comfortable and confident."
+  },
+  {
+    "instruction": "I feel unrecognized at work despite my efforts.",
+    "context": "User is a 27-year-old man in Harare, junior administrative worker.",
+    "response": "Document your contributions and communicate them appropriately in meetings. Recognition often follows consistent visibility."
+  },
+  {
+    "instruction": "I feel anxious about posting on social media.",
+    "context": "User is a 22-year-old woman in Bulawayo, university student.",
+    "response": "Most people focus on themselves. Share posts intentionally, avoid comparing yourself, and engage with supportive communities."
+  },
+  {
+    "instruction": "I feel disconnected from colleagues.",
+    "context": "User is a 26-year-old man in Harare, Ndebele family, office worker.",
+    "response": "Start by connecting with one colleague over tasks or lunch. Small interactions can develop into meaningful workplace relationships."
+  },
+  {
+    "instruction": "I feel inferior because my friends are more successful.",
+    "context": "User is a 28-year-old woman in Bulawayo, Shona family.",
+    "response": "Comparison often harms self-esteem. Focus on your own achievements and personal growth."
+  },
+  {
+    "instruction": "I feel guilty for missing my grandfather’s cultural ceremonies.",
+    "context": "User is a 30-year-old man in Mutare, Shona family.",
+    "response": "Intentions matter. You can honor him through personal rituals, storytelling, or visits to his resting place."
+  },
+  {
+    "instruction": "I feel nervous speaking in church events.",
+    "context": "User is a 25-year-old woman in Harare, Ndebele family, youth group member.",
+    "response": "Practice your points beforehand, start with familiar faces, and contribute small ideas. Confidence builds over time."
+  },
+  {
+    "instruction": "I feel unmotivated after leaving university.",
+    "context": "User is a 28-year-old man in Bulawayo, Shona family.",
+    "response": "Life direction often comes gradually. Explore internships, courses, or volunteering to regain motivation and clarity."
+  },
+  {
+    "instruction": "I feel shy introducing myself to new classmates.",
+    "context": "User is a 25-year-old woman in Harare, introverted personality.",
+    "response": "Start with simple greetings and brief conversations. Gradually, these small steps build comfort and confidence."
+  },
+  {
+    "instruction": "I feel like a failure compared to my siblings.",
+    "context": "User is a 27-year-old man in Gweru, Shona family.",
+    "response": "Focus on your own journey and achievements. Everyone’s path is unique, and comparison rarely reflects true value."
+  },
+  {
+    "instruction": "I feel anxious at community meetings and avoid speaking.",
+    "context": "User is a 27-year-old woman in Harare, Ndebele family.",
+    "response": "Prepare small contributions, start with observations, and gradually participate. Confidence grows with practice."
+  },
+  {
+    "instruction": "I feel disconnected from life and unsure of my purpose.",
+    "context": "User is a 28-year-old woman in Bulawayo, recent graduate.",
+    "response": "Purpose often emerges through exploration. Volunteer, try new activities, and reflect on what brings fulfillment."
+  },
+  {
+    "instruction": "I feel isolated in my new workplace.",
+    "context": "User is a 26-year-old man in Harare, recently started a corporate job.",
+    "response": "Connect with one colleague over lunch or shared tasks. Small connections often develop into meaningful relationships."
+  },
+  {
+    "instruction": "I feel anxious at family gatherings where I know no one.",
+    "context": "User is a 24-year-old woman in Bulawayo, Ndebele family.",
+    "response": "Attend with a trusted relative, observe customs, and engage gradually. Familiarity reduces anxiety and helps you feel more comfortable."
+  },
+  {
+    "instruction": "I feel misunderstood and unable to express myself.",
+    "context": "User is a 25-year-old man in Harare, Shona family.",
+    "response": "Seek safe spaces or creative outlets to express yourself. Over time, this builds confidence and better communication skills."
+  },
+  {
+    "instruction": "I feel unsure about my future and what to do next.",
+    "context": "User is a 28-year-old woman in Gweru, recent graduate.",
+    "response": "Explore experiences, volunteer, and try hobbies. Reflection and action help clarify your purpose and direction."
+  }
+]

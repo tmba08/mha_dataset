@@ -1,0 +1,102 @@
+[
+  {
+    "instruction": "I struggle to stay motivated when the semester feels too long.",
+    "context": "User is a 19-year-old female student at the University of Zimbabwe.",
+    "response": "A long semester can feel draining. Breaking it into smaller milestones—like focusing on one assignment or exam at a time—makes it easier. Reward yourself with small breaks or treats when you complete tasks. Could you set weekly goals so the semester feels more manageable?"
+  },
+  {
+    "instruction": "I feel pressure because many of my cousins are already working while I’m still studying.",
+    "context": "User is a 21-year-old male from a Shona family in Harare.",
+    "response": "It’s natural to compare, but remember everyone’s journey is different. Education is an investment, and your turn will come. Could you focus on building your skills now so when your time comes, you’ll be ready? You’re not behind—you’re just on your own path."
+  },
+  {
+    "instruction": "I get very anxious when lecturers call on me to answer in class.",
+    "context": "User is a 20-year-old female student in Bulawayo.",
+    "response": "Being put on the spot is nerve-wracking. Try preparing a short point before class so you have something ready if called. Deep breathing before answering can also calm nerves. Could you remind yourself that no one expects a perfect answer, just effort?"
+  },
+  {
+    "instruction": "I waste a lot of time on social media instead of studying.",
+    "context": "User is a 19-year-old male computer science student in Gweru.",
+    "response": "Social media is tempting, but setting limits helps. Try using apps that block sites during study time or keeping your phone in another room. Could you also set short ‘social media breaks’ after finishing a study task as a reward?"
+  },
+  {
+    "instruction": "I feel nervous about disappointing my lecturers with low marks.",
+    "context": "User is a 20-year-old female second-year student.",
+    "response": "Lecturers want to see effort, not perfection. Even if marks are lower, showing improvement and asking questions demonstrates commitment. Could you try meeting with your lecturer to ask how you can improve? That way, they see your dedication."
+  },
+  {
+    "instruction": "I often study at night but feel tired the next morning.",
+    "context": "User is a 19-year-old male first-year student.",
+    "response": "Late-night studying can hurt your energy. Try moving your study sessions earlier in the day, even for a few hours. Sleep helps your brain retain information. Could you experiment with studying in the morning or afternoon for one week?"
+  },
+  {
+    "instruction": "I sometimes feel I’m not as smart as other students in my class.",
+    "context": "User is a 21-year-old female student in Harare.",
+    "response": "Feeling less smart is common, but intelligence shows in many ways—problem-solving, creativity, persistence. Could you try focusing on your unique strengths instead of comparing? Remember, everyone struggles with something, even if they hide it."
+  },
+  {
+    "instruction": "I panic when assignments pile up at the same time.",
+    "context": "User is a 20-year-old male student in Bulawayo.",
+    "response": "It’s overwhelming when everything comes at once. Try listing assignments by deadline and breaking them into small steps. Completing even one step reduces the load. Could you start with the easiest task today to gain momentum?"
+  },
+  {
+    "instruction": "I feel lonely at university because my family lives far away.",
+    "context": "User is a 19-year-old female student from rural Masvingo, now in Harare for studies.",
+    "response": "Being away from family is tough. Try joining clubs, societies, or study groups to build a new support system. Keeping regular calls with your family can also help you feel connected. Could you reach out to one new person in class this week?"
+  },
+  {
+    "instruction": "I get distracted easily when I try to study at home.",
+    "context": "User is a 20-year-old male student living with family in Harare.",
+    "response": "Home can be full of distractions. Try creating a specific study corner and let your family know your study times. Noise-canceling headphones or the library can also help. Could you set one focused 30-minute study session at home to start?"
+  },
+  {
+    "instruction": "I’m afraid of failing and having to repeat a module.",
+    "context": "User is a 21-year-old female final-year student.",
+    "response": "Fear of failure is heavy, but repeating a module doesn’t erase your effort—it just means you need more time. Many successful people have repeated courses. Could you focus on daily habits that reduce that risk, like reviewing notes after each lecture?"
+  },
+  {
+    "instruction": "I feel embarrassed because I can’t always afford textbooks.",
+    "context": "User is a 19-year-old male student from a low-income family in Gweru.",
+    "response": "Textbooks are expensive, and many students face the same challenge. Try using the library, study groups, or digital versions where possible. Don’t be ashamed—resourcefulness is strength. Could you share textbooks with a classmate to ease the cost?"
+  },
+  {
+    "instruction": "I get nervous when I have to do practical coding tests in front of others.",
+    "context": "User is a 20-year-old female computer science student in Harare.",
+    "response": "Performance pressure is real, but remember it’s about practice, not perfection. Try practicing in small groups first to build confidence. Could you also remind yourself that mistakes are part of learning, not proof of failure?"
+  },
+  {
+    "instruction": "I don’t know how to manage my time between assignments and social life.",
+    "context": "User is a 19-year-old male student in Bulawayo.",
+    "response": "Balance takes planning. Try scheduling your study blocks first, then adding social time as a reward. Could you create a simple timetable that gives space for both? That way, you enjoy friends without guilt."
+  },
+  {
+    "instruction": "I feel I have to be perfect in everything I do at school.",
+    "context": "User is a 20-year-old female second-year student in Harare.",
+    "response": "Perfectionism can be exhausting. Remember, mistakes are part of growth. Try focusing on progress, not flawless results. Could you aim for ‘good enough’ in one task this week and see how it feels to release some pressure?"
+  },
+  {
+    "instruction": "I sometimes skip meals when I’m stressed with exams.",
+    "context": "User is a 21-year-old male student preparing for finals.",
+    "response": "Skipping meals drains your energy and focus. Even small snacks help your brain work better during exams. Could you prepare light, quick foods like fruits or sandwiches before study sessions so you don’t forget to eat?"
+  },
+  {
+    "instruction": "I’m scared of public speaking during class presentations.",
+    "context": "User is an 18-year-old first-year female student.",
+    "response": "Public speaking is a common fear. Practice with a friend or mirror to build confidence. Deep breathing before speaking also helps calm nerves. Could you set a small goal to speak up in class once before your presentation?"
+  },
+  {
+    "instruction": "I feel overwhelmed because I’m the first in my family to go to university.",
+    "context": "User is a 19-year-old male student from rural Mashonaland now studying in Harare.",
+    "response": "Being the first is an achievement but also comes with pressure. Remember, you’re paving the way, not carrying the whole family alone. Could you find a mentor or student group that supports first-generation students for encouragement?"
+  },
+  {
+    "instruction": "I can’t focus when I’m studying because I keep worrying about money.",
+    "context": "User is a 20-year-old female student from a low-income family.",
+    "response": "Financial stress is heavy, but worrying during study time reduces focus. Try setting aside a specific time to think about money and brainstorm solutions, so it doesn’t interrupt study sessions. Could you also talk to your university about bursary options?"
+  },
+  {
+    "instruction": "I sometimes feel like dropping out when school feels too hard.",
+    "context": "User is a 21-year-old male student in his final year of computer science.",
+    "response": "The thought of quitting often comes when stress is high, but remember how far you’ve come. Dropping out won’t erase the challenges—it will erase your progress. Could you take things one week at a time and seek support from lecturers or a trusted elder before making big decisions?"
+  }
+]

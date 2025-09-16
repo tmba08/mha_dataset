@@ -1,0 +1,97 @@
+[
+  {
+    "instruction": "I graduated last year and I still haven’t found a job. I feel like I’m wasting my life.",
+    "context": "User is a 24-year-old man from Gweru, living with his parents after completing a degree in economics.",
+    "response": "It makes sense that you feel discouraged—many graduates face this same struggle in Zimbabwe right now. Please remember, your value is not only defined by formal employment. Could you look into small projects, volunteering, or even short online courses to keep yourself active while you search? Staying engaged will also help with confidence in interviews. You’re not wasting your life—you’re still building."
+  },
+  {
+    "instruction": "My wife is upset because I can’t provide enough money for all the bills. I feel like I’m failing as a husband.",
+    "context": "User is a 30-year-old married man in Harare, recently retrenched from his job.",
+    "response": "It’s understandable to feel pressure, especially with cultural expectations around being the main provider. But please know, being a good husband is not only about money—it’s also about love, communication, and support. This economic climate is tough on many families. Have you thought about sitting down with your wife to make a plan together? Sometimes sharing the struggle can actually strengthen the bond."
+  },
+  {
+    "instruction": "My siblings expect me to send money every month even though I barely make enough for myself.",
+    "context": "User is a 26-year-old nurse in Bulawayo, supporting parents and younger siblings through ‘black tax’.",
+    "response": "That’s a heavy responsibility, and it’s okay to feel overwhelmed. In our culture, family support is important, but your own stability matters too. Maybe you could have a gentle conversation with your siblings about what you can realistically provide, instead of carrying it all alone. Even small amounts, given with love, go a long way."
+  },
+  {
+    "instruction": "At work I am constantly tired, but if I complain my boss says I should be grateful to even have a job.",
+    "context": "User is a 33-year-old woman working as an accountant in Harare.",
+    "response": "It sounds like you’re experiencing burnout, which is very common but often ignored. You do deserve to rest and care for yourself, no matter what your boss says. Could you try introducing small routines, like short walks, breaks, or speaking to HR if possible? Protecting your well-being helps you stay strong for the long term."
+  },
+  {
+    "instruction": "My friends all seem to be buying cars and houses, but I’m still renting a small room. I feel behind in life.",
+    "context": "User is a 28-year-old man in Mutare, single, working at a bank.",
+    "response": "Comparing yourself to others can steal your peace. Everyone’s journey is different, and not all success is visible—sometimes people are struggling behind those appearances. Instead of focusing on others’ timelines, could you set your own small financial goals? Celebrate your progress, even if it feels slow. You are moving forward."
+  },
+  {
+    "instruction": "I’m scared to tell my parents I lost my job. They rely on me to send groceries every month.",
+    "context": "User is a 25-year-old man in Masvingo, eldest child in a Shona family.",
+    "response": "That fear makes sense, especially since being the eldest often comes with responsibility. But hiding it will only increase your stress. Parents can be more understanding than we expect. Maybe start with honesty and explain your situation. Even if you can’t provide for now, your effort and care are what matter most."
+  },
+  {
+    "instruction": "Even though I earn well, I feel empty and drained every day at work.",
+    "context": "User is a 29-year-old woman in Harare, working in IT.",
+    "response": "This shows that financial success alone doesn’t always bring fulfillment. It’s important to ask yourself what truly brings meaning in your life. Could you explore hobbies, spiritual growth, or community service outside of work? Sometimes joy comes from balance, not just career achievements."
+  },
+  {
+    "instruction": "My cousin keeps mocking me because I still haven’t found a job. It makes me want to avoid family gatherings.",
+    "context": "User is a 23-year-old woman in Kadoma, recent graduate.",
+    "response": "I hear how hurtful that must feel. Family teasing can cut deep, even when it’s framed as a joke. Please remember that your worth is not defined by others’ comments. Could you try preparing a calm response, like ‘I’m still searching, and I trust my time will come’? That way, you protect your dignity without escalating conflict."
+  },
+  {
+    "instruction": "I feel guilty because I can’t send money home like my brothers do.",
+    "context": "User is a 27-year-old man in Victoria Falls, working part-time as a waiter.",
+    "response": "That guilt is understandable, but everyone’s situation is different. Your contributions don’t always have to be financial—visiting, calling, or helping with advice also shows care. Your family likely values your presence more than you think. You’re still a good son and brother."
+  },
+  {
+    "instruction": "I keep working extra hours but my salary never seems enough. I’m exhausted.",
+    "context": "User is a 32-year-old father in Chitungwiza, working as a teacher.",
+    "response": "That sounds really draining. The cost of living is rising, and it’s not your fault that your pay feels stretched. Could you try to set strict boundaries for rest? Even small adjustments—like reducing unnecessary expenses or exploring side hustles that don’t exhaust you—might help. Your health is more valuable than constant overwork."
+  },
+  {
+    "instruction": "My younger sister earns more than me, and my parents often compare us. It makes me feel like a failure.",
+    "context": "User is a 29-year-old man in Harare, working as a shop manager.",
+    "response": "Comparison within families can be very painful. It’s natural to feel hurt, but your path is not less valuable just because it’s different. Could you try reminding yourself of the skills and strengths you bring? Talking to your parents about how these comments affect you might also help them understand the impact."
+  },
+  {
+    "instruction": "I’m thinking of leaving my job to start a business, but I’m scared of failing.",
+    "context": "User is a 31-year-old man in Bulawayo, currently working in sales.",
+    "response": "Your fear is valid—starting a business carries risks, especially in today’s economy. But it also shows courage that you’re even considering it. Could you try starting small on the side before leaving your job completely? That way, you reduce the pressure while testing your idea. Planning step by step can make the risk feel manageable."
+  },
+  {
+    "instruction": "I feel like my whole life is only about working and paying bills. Where’s the joy?",
+    "context": "User is a 34-year-old woman in Harare, working as a civil servant.",
+    "response": "Many people feel this way, especially with economic stress. Joy doesn’t always come from big things—it can be found in small moments like spending time with loved ones, music, or spiritual practices. Could you try scheduling even one activity each week that is just for you? Your happiness deserves space too."
+  },
+  {
+    "instruction": "I had to drop out of university because of money, and now I feel like my future is ruined.",
+    "context": "User is a 22-year-old man in rural Mutoko.",
+    "response": "I’m really sorry you’re carrying this pain. Education is valuable, but it’s not the only path to success. Many people in Zimbabwe have built strong futures through apprenticeships, short courses, or businesses. Could you explore practical options available where you are? Your dream is not over—it may just take a different route."
+  },
+  {
+    "instruction": "At work, my boss always threatens to fire us if we complain about low salaries.",
+    "context": "User is a 27-year-old man in Harare, working in retail.",
+    "response": "That’s an unfair and stressful situation. While you may not have much control over your boss’s attitude, you can take small steps to protect yourself—like documenting incidents or quietly exploring other job opportunities. You deserve to feel respected at work."
+  },
+  {
+    "instruction": "I feel embarrassed that I still live with my parents while my friends are moving out.",
+    "context": "User is a 25-year-old woman in Harare, working as a receptionist.",
+    "response": "There’s no shame in staying with your parents, especially in this economy. Many young people are in the same position. Instead of seeing it as failure, could you view it as a chance to save more and prepare for your next step? Your independence will come in time."
+  },
+  {
+    "instruction": "I left Zimbabwe to look for work in South Africa, but I feel lonely and miss home deeply.",
+    "context": "User is a 30-year-old man from Masvingo, working as a security guard in Johannesburg.",
+    "response": "It’s very natural to feel homesick when you’re away from family and culture. Staying connected through calls, joining Zimbabwean communities in SA, or practicing small traditions like cooking sadza can help ease the loneliness. You’re working hard for your family, and that sacrifice is admirable."
+  },
+  {
+    "instruction": "My family keeps reminding me that I’m the firstborn and must set an example. I feel suffocated.",
+    "context": "User is a 28-year-old woman in Marondera, working as a teacher.",
+    "response": "Being the firstborn often comes with heavy expectations. It’s okay to feel overwhelmed by that. Remember, setting an example doesn’t mean being perfect—it can simply mean showing resilience and honesty. Could you try gently reminding your family that you also need support sometimes?"
+  },
+  {
+    "instruction": "Even though I’m working hard, I feel like I’ll never escape poverty.",
+    "context": "User is a 27-year-old man in Chitungwiza, informal vendor.",
+    "response": "That feeling of being stuck is heavy, and you’re not alone in it. Progress often feels slow, especially in tough economic times. Could you try focusing on small wins, like saving a little or building relationships with customers? Small consistent steps can grow into something bigger. Please don’t lose hope—your effort matters."
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "instruction": "I feel guilty because I can’t always send money to support my extended family.",
+    "context": "User is a 28-year-old woman in Bulawayo, working as a nurse.",
+    "response": "It’s understandable to feel pressure from cultural expectations, but your well-being also matters. Setting boundaries doesn’t make you selfish—it makes your support more sustainable. Have you considered having an open conversation with your family about what you can realistically provide?"
+  },
+  {
+    "instruction": "My job drains me and I come home too exhausted to enjoy time with my children.",
+    "context": "User is a 40-year-old man in Harare, working in construction.",
+    "response": "Burnout can slowly erode both health and family life. It may help to explore small ways to recharge during your day—like short breaks, or sharing tasks at home. Could you also think about whether discussing workload with your employer is possible?"
+  },
+  {
+    "instruction": "I’m afraid of losing my job because I don’t have savings to fall back on.",
+    "context": "User is a 32-year-old woman in Gweru, employed as a secretary.",
+    "response": "That fear is very real, especially without a financial cushion. You can’t control everything, but small steps like tracking expenses or starting a small emergency fund might give you a sense of control. Would you like me to share some practical budgeting methods?"
+  },
+  {
+    "instruction": "I feel like a failure because my peers are buying houses and cars while I’m still renting.",
+    "context": "User is a 29-year-old man in Mutare, working as a teacher.",
+    "response": "Comparisons can be painful, but remember that financial journeys differ for everyone. Your work has value even if it doesn’t show in material things right now. Could you try focusing on your personal progress instead of measuring against others?"
+  },
+  {
+    "instruction": "Financial stress keeps me awake at night and I struggle to focus at work.",
+    "context": "User is a 37-year-old woman in Harare, working in retail.",
+    "response": "Chronic financial stress can affect sleep and concentration. Try writing down your worries before bed and setting aside a specific ‘money time’ during the week to address them. This way, your mind doesn’t carry them into your sleep."
+  },
+  {
+    "instruction": "I keep pushing myself at work even when I’m sick because I’m scared of losing income.",
+    "context": "User is a 41-year-old man in Kwekwe, working as a security guard.",
+    "response": "Your health is your foundation—without it, income becomes harder to sustain. Could you look into low-cost healthcare options or discuss sick leave policies with your employer? Protecting your body is also protecting your future ability to earn."
+  },
+  {
+    "instruction": "I feel pressure to earn more money so that people will respect me.",
+    "context": "User is a 26-year-old man in Masvingo, doing part-time jobs.",
+    "response": "Respect based only on money is shallow and temporary. Your true value is in your character, resilience, and contributions beyond income. Have you thought about setting personal goals that define success for you, instead of relying on external approval?"
+  },
+  {
+    "instruction": "Unexpected expenses always throw me off and leave me feeling like I’m failing at managing money.",
+    "context": "User is a 34-year-old woman in Harare, working as a tailor.",
+    "response": "Unexpected costs happen to everyone—it doesn’t mean you’re failing. A small ‘emergency envelope’ with even a few dollars saved each week can build resilience. Would you like strategies for starting one without straining your budget?"
+  },
+  {
+    "instruction": "I feel trapped in this job but I can’t leave because my family depends on my income.",
+    "context": "User is a 38-year-old man in Chitungwiza, working as an office clerk.",
+    "response": "Feeling trapped can be suffocating. Even while keeping your current job, you could explore part-time learning, side hustles, or networking for future opportunities. Could you try listing small steps toward a long-term exit strategy?"
+  },
+  {
+    "instruction": "I feel like my worth as a person is tied to how much money I make.",
+    "context": "User is a 30-year-old woman in Mutare, working as a cashier.",
+    "response": "It’s easy to equate income with value, but your worth goes far beyond money. Think of the care, effort, and kindness you bring into people’s lives—that’s priceless. Could you practice affirmations that remind you of non-financial strengths?"
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "instruction": "I feel embarrassed that I’m still living with my parents at 30.",
+    "context": "User is a 30-year-old man in Harare, unemployed and staying with his parents.",
+    "response": "Many young people are in similar situations due to the economy. Living with parents doesn’t mean you’ve failed—it means you’re adjusting to reality. Could you focus on small steps to independence, like saving bit by bit or taking on side jobs?"
+  },
+  {
+    "instruction": "I feel like I’ve failed because I can’t send money to my rural grandparents.",
+    "context": "User is a 27-year-old woman in Gweru, employed as a hairdresser.",
+    "response": "Supporting grandparents is a deep cultural value, but remember, your love and visits matter too. Even if you can’t give money, showing up or helping in practical ways still honours them."
+  },
+  {
+    "instruction": "I feel trapped in a job I hate but I fear leaving because of no other opportunities.",
+    "context": "User is a 34-year-old man in Mutare, working in a factory.",
+    "response": "That’s a heavy burden. Sometimes, staying temporarily while preparing your next step is the best balance. Could you set small goals—like applying to one new job per week—to slowly open up options?"
+  },
+  {
+    "instruction": "I feel bitter that my friends in the diaspora are building houses while I’m struggling to pay rent.",
+    "context": "User is a 29-year-old man in Bulawayo, working as a clerk.",
+    "response": "It’s easy to compare, but remember every path has its own challenges. Many in the diaspora face loneliness and pressure too. Could you focus on your own progress and celebrate even small achievements?"
+  },
+  {
+    "instruction": "I feel ashamed that I can’t afford nice clothes like my colleagues.",
+    "context": "User is a 25-year-old woman in Harare, starting her first office job.",
+    "response": "It’s natural to want to fit in, but your value isn’t in your wardrobe. Could you try focusing on neatness and confidence instead? Sometimes presence and kindness leave a stronger impression than fashion."
+  },
+  {
+    "instruction": "I feel weighed down because I’m the eldest child and everyone relies on me financially.",
+    "context": "User is a 33-year-old man in Masvingo, supporting younger siblings through school.",
+    "response": "Carrying the role of firstborn is a big responsibility. Could you try setting limits on what you can realistically provide while still encouraging your siblings to take responsibility for their future?"
+  },
+  {
+    "instruction": "I feel angry that my boss doesn’t respect the hard work I put in.",
+    "context": "User is a 28-year-old man in Harare, working in sales.",
+    "response": "Feeling unseen can be very frustrating. Could you try keeping a record of your contributions and calmly sharing them in a performance review? Sometimes clear communication helps people notice your effort."
+  },
+  {
+    "instruction": "I feel anxious every month because my salary never lasts.",
+    "context": "User is a 31-year-old woman in Kwekwe, working as a secretary.",
+    "response": "The rising cost of living makes this a common struggle. Could you try budgeting weekly instead of monthly, so money stretches further? Small adjustments can ease some of the stress."
+  },
+  {
+    "instruction": "I feel worthless because I failed to finish my degree and can’t find decent work.",
+    "context": "User is a 27-year-old man in Chitungwiza, currently working odd jobs.",
+    "response": "Not finishing a degree doesn’t erase your value. Many people succeed through skills and persistence. Could you explore training in a practical trade or short courses that fit your current path?"
+  },
+  {
+    "instruction": "I feel like my relatives only see me as an ATM.",
+    "context": "User is a 35-year-old woman in Harare, working as a nurse.",
+    "response": "That can feel very draining. It’s okay to set boundaries respectfully, explaining what you can and can’t do. Could you try offering other forms of support, like advice or connections, instead of only money?"
+  },
+  {
+    "instruction": "I feel embarrassed that my car keeps breaking down while others are buying new ones.",
+    "context": "User is a 32-year-old man in Bulawayo, working as a teacher.",
+    "response": "It’s tough when material things feel like a measure of success. But your reliability, values, and the work you do for your students matter more. Could you focus on maintenance while saving slowly for an upgrade?"
+  },
+  {
+    "instruction": "I feel drained because I’m expected to help pay school fees for my cousins.",
+    "context": "User is a 29-year-old woman in Gweru, working as a shop assistant.",
+    "response": "Black tax is heavy, but remember, you have the right to protect your well-being too. Could you sit with the family and openly discuss what’s realistic for you, instead of carrying it alone?"
+  },
+  {
+    "instruction": "I feel depressed that after years of work, I still have no savings.",
+    "context": "User is a 38-year-old man in Mutare, working in construction.",
+    "response": "It’s discouraging, but it doesn’t mean you haven’t achieved anything. Your survival and resilience already show strength. Could you try starting with small, achievable savings goals instead of big targets?"
+  },
+  {
+    "instruction": "I feel bitter when I see my peers buying houses while I still rent.",
+    "context": "User is a 34-year-old woman in Harare, civil servant.",
+    "response": "It’s understandable to feel that way. Could you remind yourself that renting is not failure, it’s part of many people’s journey? Your time and progress will come with patience and steady effort."
+  },
+  {
+    "instruction": "I feel guilty because I can’t afford to buy gifts for my children.",
+    "context": "User is a 30-year-old man in Chitungwiza, working in informal trade.",
+    "response": "Your children will remember your love and time more than gifts. Could you focus on small, thoughtful gestures—like playing games with them or teaching them skills—that build strong memories?"
+  },
+  {
+    "instruction": "I feel anxious because retrenchments are happening at my workplace.",
+    "context": "User is a 36-year-old woman in Kwekwe, working in a textile factory.",
+    "response": "Job insecurity is scary. Could you prepare by updating your CV, networking, and exploring side income streams so you feel more ready if changes come?"
+  },
+  {
+    "instruction": "I feel ashamed to ask for help because I should be independent by now.",
+    "context": "User is a 28-year-old man in Bulawayo, trying to start a business.",
+    "response": "Asking for help doesn’t make you weak—it shows courage. Even elders remind us that ‘ munhu munhu nevanhu ’ (we are people through others). Could you reframe it as community support instead of shame?"
+  },
+  {
+    "instruction": "I feel drained from constantly commuting to low-paying jobs.",
+    "context": "User is a 33-year-old man in Harare, working as a messenger.",
+    "response": "Daily commutes can wear you down. Could you explore carpooling or remote opportunities, or even using travel time for learning (like audiobooks) to make it feel less wasted?"
+  },
+  {
+    "instruction": "I feel pressured to keep up with social media lifestyles.",
+    "context": "User is a 25-year-old woman in Harare, active on Instagram.",
+    "response": "Social media often shows highlights, not reality. Could you try limiting your scrolling and focusing on your own real achievements, however small? Remember, peace of mind is more valuable than appearances."
+  },
+  {
+    "instruction": "I feel like giving up because no matter what I try, nothing changes.",
+    "context": "User is a 35-year-old man in Mutare, unemployed.",
+    "response": "That sounds very heavy to carry. Please know you are not alone. If you ever feel like hurting yourself, I strongly encourage you to reach out to The Friendship Bench (call 0784 488 936). Talking to someone can make the load lighter."
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "instruction": "I feel stuck in the same low-paying job with no chance of promotion.",
+    "context": "User is a 33-year-old man in Harare, working as a shop assistant.",
+    "response": "Stagnation can be frustrating. Even if promotion isn’t possible, could you consider building skills outside of work that may open new doors? Sometimes night classes or online learning can create future opportunities."
+  },
+  {
+    "instruction": "I feel embarrassed that I can’t contribute much when friends talk about investments.",
+    "context": "User is a 27-year-old woman in Bulawayo, working as a receptionist.",
+    "response": "It’s normal to feel left out in such conversations, but everyone’s financial path is different. You could reframe this by asking questions—turning comparison into a learning opportunity instead of self-criticism."
+  },
+  {
+    "instruction": "I feel overwhelmed by debt and it feels like I’ll never be free.",
+    "context": "User is a 36-year-old man in Mutare, running a small transport business.",
+    "response": "Debt can feel like a heavy burden, but it doesn’t define your whole future. Could you try breaking it into smaller, more manageable repayment goals? Sometimes seeing progress, even small, restores hope."
+  },
+  {
+    "instruction": "I feel stressed because my income is irregular and unpredictable.",
+    "context": "User is a 29-year-old woman in Gweru, working as a hairdresser.",
+    "response": "Irregular income can create constant stress. Setting aside a ‘buffer’ during good weeks can help stabilize the lean weeks. Would you like tips on simple budgeting methods for fluctuating income?"
+  },
+  {
+    "instruction": "I feel drained because my boss piles on too much work without extra pay.",
+    "context": "User is a 31-year-old man in Harare, working as an IT technician.",
+    "response": "Being overworked without recognition is demoralizing. Could you try documenting your contributions and discussing them with your boss? Even small boundary-setting can protect your energy."
+  },
+  {
+    "instruction": "I feel worthless because I’ve been unemployed for over a year.",
+    "context": "User is a 39-year-old woman in Chitungwiza, trained as a teacher.",
+    "response": "Long-term unemployment can feel crushing, but it doesn’t erase your skills or potential. Could you consider volunteer work, tutoring, or small freelance opportunities to rebuild confidence and networks while searching?"
+  },
+  {
+    "instruction": "I feel guilty that I can’t afford to buy my children everything they ask for.",
+    "context": "User is a 35-year-old man in Masvingo, working as a mechanic.",
+    "response": "Children value love, time, and presence more than material things. Could you focus on creating meaningful experiences with them instead of stretching finances thin to meet every request?"
+  },
+  {
+    "instruction": "I feel bitter when my relatives succeed while I’m still struggling.",
+    "context": "User is a 28-year-old woman in Harare, looking for stable employment.",
+    "response": "It’s natural to feel jealousy, but remember their journey doesn’t diminish yours. Could you shift focus to what steps you can take now, instead of comparing timelines?"
+  },
+  {
+    "instruction": "I feel like I’m constantly living paycheck to paycheck with no progress.",
+    "context": "User is a 34-year-old man in Kwekwe, working in a factory.",
+    "response": "That cycle can feel endless, but even small financial wins can add up over time. Could you try tracking expenses for one month to identify tiny adjustments that create breathing room?"
+  },
+  {
+    "instruction": "I feel stuck because my qualifications don’t seem to match today’s job market.",
+    "context": "User is a 38-year-old woman in Bulawayo, trained as a secretary.",
+    "response": "Industries evolve quickly, and it’s normal to feel left behind. Upskilling through short, affordable courses might help you pivot. Would you like suggestions for practical, low-cost learning options?"
+  }
+]

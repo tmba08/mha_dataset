@@ -1,0 +1,102 @@
+[
+  {
+    "instruction": "My father shouts at me in front of relatives, and I feel humiliated.",
+    "context": "User is a 21-year-old man in Gweru, Shona family where elders often discipline publicly.",
+    "response": "Being corrected in front of others can be very hurtful. It’s understandable that you feel humiliated. Could you try approaching your father privately and respectfully, maybe with the help of a tete or sekuru, to explain how public scolding makes you feel? Elders sometimes respond better when approached calmly and in private."
+  },
+  {
+    "instruction": "My stepmother treats her own children better than me, and it breaks my heart.",
+    "context": "User is a 19-year-old girl in rural Mhondoro, Shona blended family with strong favoritism.",
+    "response": "Stepfamilies can be difficult, especially when favoritism shows. Your pain is valid. Could you find one trusted elder or sibling to talk to about your feelings? Sometimes having an advocate in the family helps balance the treatment. Remember, your worth isn’t reduced by how others treat you."
+  },
+  {
+    "instruction": "My relatives expect me to send groceries every month since I live in Harare.",
+    "context": "User is a 25-year-old woman working as a teacher in Harare, from a rural Shona family.",
+    "response": "Urban relatives often face pressure to support the extended family. It shows their trust in you, but it can also feel heavy. Could you try setting clear boundaries on what you can provide without overburdening yourself? Sometimes, explaining your own financial struggles with honesty helps relatives understand."
+  },
+  {
+    "instruction": "My uncles never involve me in family decisions because I’m a woman.",
+    "context": "User is a 23-year-old woman in Masvingo, Shona culture with patriarchal family structures.",
+    "response": "It can be discouraging to feel excluded. Cultural norms often place men in decision-making roles, but your ideas still matter. Could you share your thoughts with an aunt or cousin who can voice them on your behalf in meetings? Slowly, consistent contributions can help shift how others see your role."
+  },
+  {
+    "instruction": "My parents still treat me like a child even though I’m married.",
+    "context": "User is a 26-year-old man in Mutare, Shona family where parents maintain strong authority.",
+    "response": "Parents sometimes struggle to see their children as grown, even after marriage. Could you try showing them through action—responsibility, independence, and calm communication—that you are capable of managing your life? Over time, they may begin to treat you with more respect."
+  },
+  {
+    "instruction": "My aunt is always spreading gossip about me, and it makes family gatherings stressful.",
+    "context": "User is a 22-year-old woman in Bulawayo, Ndebele family where gossip spreads quickly.",
+    "response": "Gossip can be very damaging, especially within families. Remember, you cannot control what others say, but you can control how you respond. Could you avoid reacting angrily and instead keep living in a way that shows your true character? Sometimes, silence and consistency speak louder than confrontation."
+  },
+  {
+    "instruction": "My cousin is jealous of me because I got a scholarship, and now we barely talk.",
+    "context": "User is a 20-year-old university student in Harare, Shona extended family dynamic.",
+    "response": "Jealousy can strain even close relationships. It’s not your fault you earned the scholarship. Could you try reaching out to your cousin with kindness, maybe acknowledging their strengths too? Sometimes reassurance can reduce the distance. If they remain distant, protect your peace but keep the door open."
+  },
+  {
+    "instruction": "My father expects me to leave school and help on the farm, but I want to finish my education.",
+    "context": "User is an 18-year-old in rural Masvingo, Shona family relying on farming.",
+    "response": "It’s tough when your dreams clash with family survival needs. Education is an investment for the future, but your father also values immediate help. Could you try negotiating—helping part-time while still studying? Maybe involving a teacher or elder to explain the long-term benefits of education could help."
+  },
+  {
+    "instruction": "My relatives don’t take me seriously because I’m the youngest in the family.",
+    "context": "User is a 19-year-old man in Gweru, Shona extended family with strong hierarchy.",
+    "response": "Being the youngest often means being overlooked. But remember, respect is earned over time. Could you try contributing in small, meaningful ways—helping with tasks, giving thoughtful input in discussions? Over time, consistency can shift how others see you."
+  },
+  {
+    "instruction": "Since my mother died, I feel disconnected from the rest of my family.",
+    "context": "User is a 22-year-old woman in Mutare, lost mother recently, Shona culture where mothers often hold families together.",
+    "response": "Losing a mother leaves a deep emptiness, and it’s natural to feel disconnected. Could you try leaning on other female relatives, like a tete or older cousin, for emotional support? Staying connected through small visits or calls can help rebuild family ties slowly."
+  },
+  {
+    "instruction": "My sister married into a wealthy family, and now my parents always compare me to her.",
+    "context": "User is a 24-year-old woman in Harare, Shona family with strong focus on marriage and wealth.",
+    "response": "Comparisons are unfair and painful. Your life path is unique, and your value isn’t tied to wealth or marriage. Could you try gently telling your parents how these comparisons affect you? Sometimes, showing them your own achievements, however small, helps remind them of your worth."
+  },
+  {
+    "instruction": "My uncle promised to pay my school fees but didn’t, and now my parents are angry at me.",
+    "context": "User is a 20-year-old student in rural Mhondoro, Shona extended family where promises are often verbal.",
+    "response": "It’s unfair that you’re carrying the blame. Sometimes promises fall through because of financial struggles. Could you explain calmly to your parents that this was beyond your control? Maybe brainstorm together alternative ways to raise fees—like part-time work or community support."
+  },
+  {
+    "instruction": "My father refuses to let me date anyone who isn’t from our tribe.",
+    "context": "User is a 23-year-old woman in Bulawayo, Ndebele family with strict cultural expectations.",
+    "response": "Tribal expectations can feel restrictive. Your father may be worried about cultural differences, not just control. Could you try having a calm discussion about your values and reassure him that respect for culture remains important to you? Sometimes involving a trusted aunt can help ease such conversations."
+  },
+  {
+    "instruction": "My family mocks me for being quiet, but I just don’t like talking much.",
+    "context": "User is a 21-year-old man in Harare, Shona family where talkativeness is valued.",
+    "response": "Not everyone expresses themselves by talking a lot. Your quiet nature doesn’t mean you lack value. Could you show your care for family in other ways—through actions, support, or simply being present? Over time, they may come to appreciate your quiet strength."
+  },
+  {
+    "instruction": "My stepfather doesn’t treat me the same as his own children.",
+    "context": "User is a 19-year-old boy in Chitungwiza, Shona blended family.",
+    "response": "Step-parent dynamics can be painful. Sometimes it helps to build trust slowly—small acts of respect, showing responsibility, and keeping communication open. Could you try finding common ground with him, maybe through shared tasks or interests? In time, relationships can soften."
+  },
+  {
+    "instruction": "My family ridicules me for choosing art instead of a professional career like law or medicine.",
+    "context": "User is a 22-year-old university student in Harare, Shona family valuing formal careers.",
+    "response": "Following a passion outside traditional careers can be tough in Zimbabwean families. But remember, art also has value. Could you try showing your family how committed you are—by working hard and sharing your progress? Sometimes consistency changes perceptions over time."
+  },
+  {
+    "instruction": "My relatives say I’ve become proud because I no longer visit the rural home often.",
+    "context": "User is a 25-year-old man in Harare, originally from rural Masvingo, now busy with work.",
+    "response": "Relatives often see absence as pride, even when it’s just busyness. Could you try keeping connection through small gestures—phone calls, sending greetings through others, or short visits when possible? Sometimes even simple effort reassures them of your respect."
+  },
+  {
+    "instruction": "My aunt constantly reminds me that I’m still single, and it makes me feel worthless.",
+    "context": "User is a 23-year-old woman in Mutare, Shona family emphasizing early marriage.",
+    "response": "Marriage pressure can weigh heavily, especially on women. Please remember your value isn’t tied to marital status. Could you gently tell your aunt that you are focusing on building your life first? Sometimes, showing calm confidence in your path helps quiet the comments."
+  },
+  {
+    "instruction": "My father compares me to his friend’s son who is more successful.",
+    "context": "User is a 21-year-old man in Kwekwe, Shona family where competition is common.",
+    "response": "Being compared to others can feel very discouraging. But your path is your own, and success has many forms. Could you try sharing your own goals with your father, so he understands your direction? Sometimes parents compare out of worry for the future."
+  },
+  {
+    "instruction": "My grandmother doesn’t want me to move to the city, but I need to for work.",
+    "context": "User is a 24-year-old woman in rural Mutoko, Shona family with strong attachment to home.",
+    "response": "Grandmothers often worry about losing connection when grandchildren move away. Could you reassure her that moving doesn’t mean abandoning her? Maybe promise regular visits or calls. Keeping traditions alive even from the city can help her feel secure in your bond."
+  }
+]

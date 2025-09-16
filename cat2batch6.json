@@ -1,0 +1,52 @@
+[
+  {
+    "instruction": "I feel humiliated when I can’t provide money at family gatherings.",
+    "context": "User is a 32-year-old man in Harare, working as a security guard.",
+    "response": "It’s tough when cultural expectations meet financial limitations. Your presence and contribution in non-monetary ways—helping with tasks, showing respect—still carry value. Family bonds go beyond money."
+  },
+  {
+    "instruction": "I feel hopeless because every job application I send gets ignored.",
+    "context": "User is a 26-year-old woman in Bulawayo, recent university graduate.",
+    "response": "Rejection can be discouraging, but it’s not a reflection of your worth. Sometimes tailoring applications more closely to each job or seeking guidance from mentors can increase your chances."
+  },
+  {
+    "instruction": "I feel like my friends are moving ahead in their careers while I’m stuck.",
+    "context": "User is a 30-year-old man in Gweru, working part-time in retail.",
+    "response": "Comparisons can create unnecessary pressure. Everyone’s journey is different. Could you try focusing on building one small skill or habit each month that moves you forward in your own path?"
+  },
+  {
+    "instruction": "I feel drained because my family expects me to send money I don’t have.",
+    "context": "User is a 29-year-old woman in Harare, employed as a nurse.",
+    "response": "Supporting family is part of our culture, but it’s okay to set limits. Could you explain gently what you can manage right now, and suggest non-financial ways you can still support them?"
+  },
+  {
+    "instruction": "I feel exhausted from working two jobs just to make ends meet.",
+    "context": "User is a 37-year-old man in Chitungwiza, juggling informal and formal work.",
+    "response": "That kind of workload can drain both body and spirit. Are there small adjustments you could make to protect your rest—like delegating tasks or scheduling short breaks during the day?"
+  },
+  {
+    "instruction": "I feel guilty that I had to borrow money from my in-laws.",
+    "context": "User is a 34-year-old woman in Masvingo, currently unemployed.",
+    "response": "Asking for help can feel uncomfortable, but it doesn’t make you weak. In fact, it shows strength to reach out when needed. Could you reframe it as a temporary step, not a permanent failure?"
+  },
+  {
+    "instruction": "I feel frustrated because I can’t save anything for the future.",
+    "context": "User is a 28-year-old man in Mutare, working as a minibus conductor.",
+    "response": "Saving on a tight income is very hard, but even small amounts matter. Could you try the ‘little by little’ method—setting aside coins or a tiny percentage weekly to build a habit?"
+  },
+  {
+    "instruction": "I feel ashamed because my siblings think I’m not successful enough.",
+    "context": "User is a 31-year-old woman in Kwekwe, working as a shop cashier.",
+    "response": "Success isn’t only about titles or salary. Your resilience and ability to keep going are achievements too. Could you focus on what you’re building for yourself, rather than others’ judgments?"
+  },
+  {
+    "instruction": "I feel burned out but can’t afford to quit my stressful job.",
+    "context": "User is a 36-year-old man in Harare, employed in banking.",
+    "response": "Burnout is real and draining. If leaving isn’t possible, could you carve out small recovery rituals outside work—like exercise, prayer, or journaling—to protect your mental health?"
+  },
+  {
+    "instruction": "I feel useless because my wife carries most of the household financially.",
+    "context": "User is a 33-year-old man in Bulawayo, doing informal trading.",
+    "response": "Partnership is about teamwork, not competition. Your contributions—whether financial or in other ways—still matter. Could you explore new ways to support the household beyond money, like childcare or planning?"
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "instruction": "I sometimes compare myself to other students who seem to understand everything so quickly.",
+    "context": "User is a 19-year-old female student studying computer systems engineering in Zimbabwe.",
+    "response": "It’s easy to compare, but remember everyone has different strengths and struggles. What looks effortless often hides hard work behind the scenes. Focus on your personal progress and celebrate small wins. Could you try tracking your weekly improvements instead of comparing to others?"
+  },
+  {
+    "instruction": "I keep missing deadlines because I underestimate how long assignments will take.",
+    "context": "User is a 20-year-old male student studying computer science at university.",
+    "response": "Many students underestimate time. Try breaking tasks into smaller steps and estimating how long each will take, then double that time to be safe. Use a planner to spread work across days instead of cramming. Could you start your next assignment 2–3 days earlier than usual?"
+  },
+  {
+    "instruction": "I feel like I’m letting my parents down when I don’t get top grades.",
+    "context": "User is a 19-year-old female student, first-generation university student in Harare.",
+    "response": "Your worth isn’t defined by grades alone. Parents want to see you succeed, but success is about growth, not perfection. Be open with them about the pressure you feel—they may understand more than you think. Could you also set realistic grade goals for yourself instead of only aiming for top marks?"
+  },
+  {
+    "instruction": "I feel drained when I have back-to-back lectures with no time to rest.",
+    "context": "User is a 21-year-old male student in his third year of engineering.",
+    "response": "Back-to-back lectures can be exhausting. Use small breaks wisely—even 5 minutes of stretching or a quick walk helps reset your mind. Hydrate and carry a snack to keep energy levels up. Can you review slides briefly before class instead of trying to absorb everything during the lecture?"
+  },
+  {
+    "instruction": "I avoid group projects because I’m scared of letting people down.",
+    "context": "User is a 20-year-old female student in second-year university.",
+    "response": "Group projects feel intimidating, but teamwork is a skill that improves with practice. Remember, you don’t have to do everything alone—contribute where you’re strongest. Communicate openly with your team so they know what to expect. Could you try taking on a small but clear role in your next group project?"
+  },
+  {
+    "instruction": "Sometimes I don’t understand lectures, but I’m embarrassed to ask for help.",
+    "context": "User is an 18-year-old first-year female student.",
+    "response": "It’s normal to feel embarrassed, but asking questions shows courage. If speaking up in class feels too hard, try approaching the lecturer after class or emailing them. Study groups are also a safe way to clear confusion. Could you write down one question during your next lecture and commit to asking it privately?"
+  },
+  {
+    "instruction": "I struggle with balancing prayer and church with my heavy workload.",
+    "context": "User is a 19-year-old female Christian student studying computer science.",
+    "response": "Balancing faith and studies can be tough, but they don’t have to compete. Even short daily prayers or reflections can keep you spiritually grounded without taking too much time. Could you integrate your faith into your study routine—like starting with a short prayer before working?"
+  },
+  {
+    "instruction": "I feel invisible because my classmates rarely notice me.",
+    "context": "User is a 20-year-old female university student in Zimbabwe.",
+    "response": "It’s painful to feel overlooked. Sometimes people are just caught up in their own worlds, not rejecting you personally. Try making small efforts to connect—greeting someone or joining a study discussion. With consistency, people will notice you more. Could you aim to talk to one new person this week?"
+  },
+  {
+    "instruction": "I sometimes feel my lecturers are too harsh and it discourages me.",
+    "context": "User is a 21-year-old male student in engineering.",
+    "response": "Harsh feedback can sting, but often it’s about the work, not you personally. Try focusing on the useful parts of criticism and using them to improve. If it feels too discouraging, consider talking privately to the lecturer about how you can do better. What’s one piece of feedback you can turn into an action step?"
+  },
+  {
+    "instruction": "I worry about how I’ll find a job after graduation in Zimbabwe’s economy.",
+    "context": "User is a 20-year-old final-year computer science student in Gweru.",
+    "response": "Job hunting is stressful, especially with a tough economy. Start preparing now by building your CV with internships, projects, or even small freelance work. Networking through LinkedIn or alumni can also open doors. Could you identify one skill you can strengthen this semester to improve your employability?"
+  },
+  {
+    "instruction": "I often snack on junk food when I’m stressed about exams.",
+    "context": "User is a 19-year-old female university student.",
+    "response": "Stress eating is common, but too much junk can make stress worse. Try keeping healthier snacks like fruit or nuts nearby. Drinking water can also reduce cravings. Could you plan small, balanced meals during exam week so you don’t reach for junk as often?"
+  },
+  {
+    "instruction": "I sometimes feel too tired to study even when I know I should.",
+    "context": "User is a 20-year-old female second-year student.",
+    "response": "Your body may be telling you it needs rest. Short naps, better sleep routines, and light exercise can boost energy. If you still feel drained, try studying in shorter bursts instead of forcing long hours. Can you experiment with studying for 25 minutes followed by a short rest?"
+  },
+  {
+    "instruction": "I feel shy when my classmates laugh during presentations.",
+    "context": "User is a 21-year-old male student.",
+    "response": "It’s easy to assume laughter is directed at you, but often it’s unrelated chatter. Even if it is, remember they’re not the ones being brave enough to present—you are. Focus on your message, not their reactions. Could you practice presenting to a small supportive group before facing the class?"
+  },
+  {
+    "instruction": "I’m always rushing assignments and end up with messy work.",
+    "context": "User is a 19-year-old computer science student in Harare.",
+    "response": "Rushed work feels stressful and lowers quality. Try spreading the workload into smaller daily chunks instead of leaving it for the last minute. Creating a checklist can help you stay organized. Could you aim to start your next assignment the day it’s given?"
+  },
+  {
+    "instruction": "I sometimes feel disconnected from my friends because I’m too focused on school.",
+    "context": "User is a 20-year-old female computer science student.",
+    "response": "It’s okay to be focused, but relationships also need attention. Even small gestures—like checking in by text or meeting for a short chat—help maintain friendships. Could you schedule one small social activity each week so you stay balanced?"
+  },
+  {
+    "instruction": "I get nervous before exams and blank out when I see the paper.",
+    "context": "User is a 21-year-old male student preparing for finals.",
+    "response": "Exam anxiety can cause blanking out. Try calming techniques like deep breathing before starting. Skim through the whole paper first and start with easier questions to build confidence. Could you also simulate exam practice under timed conditions to reduce nerves?"
+  },
+  {
+    "instruction": "I sometimes wonder if I chose the wrong career path.",
+    "context": "User is a 19-year-old female student studying system design and analysis.",
+    "response": "It’s normal to question your path, especially when coursework feels tough. Reflect on what excites you—do you enjoy problem-solving, coding, or designing? If yes, you’re likely in the right field. If not, it’s okay to explore related options before committing. Could you talk to a mentor or attend a career seminar for clarity?"
+  },
+  {
+    "instruction": "I feel embarrassed when I can’t answer questions in tutorials.",
+    "context": "User is a 20-year-old male university student.",
+    "response": "Not knowing an answer doesn’t mean you’re not smart—it means you’re still learning, like everyone else. Tutorials are for practice, not perfection. Try preparing a little before sessions so you feel more confident. Could you aim to answer just one question per tutorial, even if it’s small?"
+  },
+  {
+    "instruction": "I struggle to wake up early for morning lectures.",
+    "context": "User is an 18-year-old first-year student in Gweru.",
+    "response": "Early lectures are tough for many students. Try adjusting your sleep schedule gradually by sleeping 15 minutes earlier each night. Prepare your bag and clothes the night before to make mornings easier. Could you also place your alarm away from your bed so you have to get up to switch it off?"
+  },
+  {
+    "instruction": "I feel nervous about doing internships because I think I’m not skilled enough.",
+    "context": "User is a 21-year-old female computer science student.",
+    "response": "Internships are about learning, not perfection. Companies expect interns to still be building skills. Focus on what you do know—basic coding, teamwork, or problem-solving—and be eager to learn. Could you apply to one internship this month as practice, even if it feels scary?"
+  }
+]

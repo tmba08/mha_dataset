@@ -1,0 +1,102 @@
+[
+  {
+    "instruction": "I’ve been passed over for promotion again and I feel worthless compared to my colleagues.",
+    "context": "User is a 34-year-old man in Harare, married with two children, works as an administrative officer in a government department.",
+    "response": "That sting of being overlooked is real and it’s normal to feel deflated. Promotions can be affected by many things—office politics, budgets, timing—not only your ability. You’ve shown resilience simply by staying and contributing. Could you ask for constructive feedback from your supervisor so you know what to build on? Also consider documenting your achievements and looking for mentors or short courses to strengthen your case. Small, practical steps can restore a sense of control and dignity."
+  },
+  {
+    "instruction": "My family expects me to support everyone but I’m barely covering my own bills.",
+    "context": "User is a 29-year-old woman in Bulawayo, the primary earner in an extended Shona family, working as a clinic assistant.",
+    "response": "Being the household supporter brings heavy pressure, especially when many rely on you. It’s okay to love your family and still set limits so you don’t collapse. A clear, respectful conversation about what you can realistically give each month—perhaps with the help of a trusted uncle or aunt—often helps manage expectations. You could also prioritise essentials (food, rent, school fees) and explain that this protects your ability to help for the long term."
+  },
+  {
+    "instruction": "I feel humiliated that I have to do menial jobs after getting a diploma.",
+    "context": "User is a 25-year-old man in Gweru, diploma in hospitality, currently doing casual labor.",
+    "response": "That sense of humiliation is understandable—education comes with hopes. Please remember there is dignity in work, and many people take temporary jobs while the right opportunity arrives. Use this time to build networks, update your CV, volunteer in your field if possible, or do small projects that demonstrate your skills. Each step preserves momentum toward the career you trained for."
+  },
+  {
+    "instruction": "I work long hours and still come home to more responsibilities — I’m exhausted.",
+    "context": "User is a 38-year-old woman in Mutare, factory supervisor and mother of three, supporting elderly parents too.",
+    "response": "You’re carrying a heavy load across work and family — it’s no wonder you feel exhausted. Try to identify one small boundary you can set (for example, a fixed hour you stop checking work messages) and one small self-care routine (a 10-minute walk, a short call with a friend). Also, delegating one task at home or asking a trusted sibling to share some duties can relieve pressure. Protecting even a sliver of time for yourself helps your energy last longer."
+  },
+  {
+    "instruction": "My employer hasn’t paid salaries on time several months and I don’t know how to manage.",
+    "context": "User is a 31-year-old man in Harare, works in a small private firm where payroll is irregular.",
+    "response": "Irregular pay is destabilising and creates constant worry. First, document the missed payments and, if possible, ask HR or management for a clear timeline in writing. Meanwhile, identify short-term coping steps — talk to your landlord about a payment plan, reduce non-essential spending, or find a small, reliable side income to bridge gaps. If the employer repeatedly fails to pay, consider looking for more stable work; your financial security matters."
+  },
+  {
+    "instruction": "Everyone on social media seems to be doing better than me — it makes me feel like a failure.",
+    "context": "User is a 27-year-old woman in Harare, active on Instagram and WhatsApp, entry-level marketing job.",
+    "response": "Social media shows highlight reels, not the full story — comparison is a trap. Try limiting time on platforms that trigger those feelings and deliberately note three real, private accomplishments each week (no matter how small). That practice grounds you in what you actually achieve rather than what feeds your envy. Also remember: material displays don’t equal life satisfaction."
+  },
+  {
+    "instruction": "I support my siblings’ school fees but now I’m struggling to pay my own rent.",
+    "context": "User is a 28-year-old man in Masvingo, eldest sibling, works as a security guard.",
+    "response": "Balancing black tax and your own survival is very hard. It’s okay to reassess priorities for a season. Consider a frank but respectful family meeting where you explain the strain and propose a shared plan (e.g., siblings contribute small amounts or parents help seek alternatives). Even a temporary reduction in your monthly support can protect you from deeper crises."
+  },
+  {
+    "instruction": "I was told to ‘be grateful’ when I asked for a pay rise — it makes me feel stuck.",
+    "context": "User is a 35-year-old woman in Kwekwe, works in administrative support at a small NGO.",
+    "response": "Being dismissed like that is demoralising. If a raise isn’t possible now, ask for specific, written performance goals that would justify a future increase. Also explore non-monetary benefits you might negotiate (flexible hours, training, or extra leave). If the workplace culture consistently undervalues you, quietly exploring other options while you keep performing can be a practical next step."
+  },
+  {
+    "instruction": "My spouse recently lost their job and now the whole family looks to me — I feel terrified.",
+    "context": "User is a 33-year-old woman in Bulawayo, both partners previously shared finances, now sole earner.",
+    "response": "Sudden single-income pressure is frightening — your feelings are valid. Start with a joint financial plan that lists immediate essentials and temporary cuts. Ask your spouse to take on non-financial contributions (childcare, chores, networking for work), so the burden is shared differently. You’re not bearing this alone; a team approach reduces fear and builds practical solutions."
+  },
+  {
+    "instruction": "I keep getting short-term contracts and never permanent roles — I worry about my future.",
+    "context": "User is a 26-year-old man in Harare, works on rolling short contracts in events management.",
+    "response": "Short contracts make planning difficult. You might use contract periods to grow skills that are in demand (digital skills, bookkeeping, project coordination) and network deliberately with employers who hire permanently. Consider asking supervisors for feedback and expressing your interest in permanent roles—sometimes visibility changes decisions."
+  },
+  {
+    "instruction": "I feel ashamed that I can’t afford to pay lobola as my family expects.",
+    "context": "User is a 29-year-old man in Gweru, engaged, traditional Shona family expecting full roora.",
+    "response": "Lobola is culturally important and the pressure can be overwhelming. Many young couples today negotiate realistic packages or phased payments. Discuss options with both families and consider mediation through respected elders (sekuru or malume) so the solution honors tradition while matching your financial reality. Your commitment to your partner matters more than a single payment."
+  },
+  {
+    "instruction": "I went months without work and sometimes feel so low I don’t want to get out of bed.",
+    "context": "User is a 30-year-old man in Mutare, long-term unemployed and increasingly isolated.",
+    "response": "I’m really sorry you’re feeling this way — prolonged joblessness can take a heavy toll on mood. If you ever feel like harming yourself or unable to cope, please contact a local crisis line immediately (Friendship Bench: 0784 488 936). Beyond that, trying small daily routines (short walks, brief calls with a friend, or applying to one job a day) can begin to restore rhythm. Reaching out to community groups, a church, or local career centers may also open unexpected leads. You don’t have to carry this alone."
+  },
+  {
+    "instruction": "My workplace expects me to work overtime without extra pay and it’s becoming unbearable.",
+    "context": "User is a 28-year-old woman in Harare, junior sales associate at a retail company.",
+    "response": "Unpaid overtime is exploitative and unsustainable. Keep a record of hours worked and, if possible, raise the issue calmly with your manager or HR, asking for fair compensation or clearer expectations. If the practice is company-wide and harmful, consider seeking other employers who respect work–life balance. Your time and health have real value."
+  },
+  {
+    "instruction": "I feel inferior because I don’t own a business like my cousin who’s always boasting.",
+    "context": "User is a 27-year-old man in Zvishavane, employed in a government office, extended family comparisons.",
+    "response": "Cousin boasting can sting, but their decisions don’t diminish your worth. Owning a business is one path among many, and it carries its own risks. If starting a business appeals to you, consider low-cost pilots first; if not, focus on career growth within your field. Your value rests on more than entrepreneurial status."
+  },
+  {
+    "instruction": "I worry about my children’s future because I can’t afford extra school fees or tutoring.",
+    "context": "User is a 36-year-old mother in Harare, single parent working as a cleaner.",
+    "response": "Your worry shows your love. Many parents face the same challenge; the most important investment is time and encouragement. Speak with teachers about affordable options or school payment plans, and explore community programmes that offer tutoring. Small study routines at home and encouragement often help children more than costly extras."
+  },
+  {
+    "instruction": "My boss publicly criticises me and I feel humiliated in front of colleagues.",
+    "context": "User is a 32-year-old woman in Kwekwe, office administrator in a small company.",
+    "response": "Public humiliation at work is unacceptable and damaging. If it continues, document incidents and consider raising it with HR or a trusted senior. If there’s no recourse internally, quietly exploring other roles where you’ll be treated with respect is sensible. You deserve dignity at work."
+  },
+  {
+    "instruction": "I feel pressure to send money home because my relatives assume city life means easy money.",
+    "context": "User is a 29-year-old man in Harare, works in the informal sector.",
+    "response": "That assumption is common and can be hurtful. A gentle, factual explanation of your expenses and limits can ground expectations. Offer alternative ways to help (skills sharing, assisting with job leads in the village) so family sees your effort even when cash is scarce."
+  },
+  {
+    "instruction": "I want to leave my toxic workplace but I’m terrified my CV won’t attract other employers.",
+    "context": "User is a 35-year-old woman in Bulawayo, mid-level HR officer trapped in a hostile office culture.",
+    "response": "Leaving a toxic job is courageous but scary. Start by quietly updating your CV, collecting references where possible, and applying discreetly while you remain employed. Networking through professional groups, church, or alumni can lead to openings where culture is healthier. Planning your exit gives you power and safety."
+  },
+  {
+    "instruction": "I feel like I’m always the family fixer — people call me only when something goes wrong and then I’m expected to pay.",
+    "context": "User is a 31-year-old man in Masvingo, employed as a driver and the family’s go-to problem solver.",
+    "response": "Being the family fixer can leave you used and exhausted. It’s okay to say no or to ask for shared responsibility. Consider proposing a family emergency fund where everyone contributes a little; that spreads the load and protects you from being the only payer."
+  },
+  {
+    "instruction": "I’m considering moving abroad for work but I’m scared to leave my aging parents.",
+    "context": "User is a 28-year-old woman in Harare, single, considering migration to South Africa for better pay.",
+    "response": "That’s a weighty decision and your concern for your parents is heartfelt. Many families find compromises: one person works abroad for a period while maintaining frequent contact, remittances, and plans for care at home. Discuss practical caregiving plans with siblings or elders, and if you go, set regular check-ins so distance doesn’t become absence. Migration can help economically but it also needs careful family planning."
+  }
+]

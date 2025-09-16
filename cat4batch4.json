@@ -1,0 +1,102 @@
+[
+  {
+    "instruction": "I feel stressed balancing schoolwork and part-time work.",
+    "context": "User is a 20-year-old female in Harare, Shona family, university student.",
+    "response": "Balancing responsibilities can be overwhelming. Try creating a realistic schedule, prioritize tasks, and remember to rest. Small steps help manage stress."
+  },
+  {
+    "instruction": "I feel pressured to dress like my friends to fit in.",
+    "context": "User is an 18-year-old male in Bulawayo, Ndebele family, high school student.",
+    "response": "Peer pressure can be strong, but staying true to your style builds confidence. True friends value your personality over your wardrobe."
+  },
+  {
+    "instruction": "I feel anxious comparing my social media posts to others.",
+    "context": "User is a 21-year-old female in Harare, Shona family, university student.",
+    "response": "Remember that social media is a highlight reel. Focus on your own growth and experiences rather than comparisons."
+  },
+  {
+    "instruction": "I feel heartbroken after my first serious crush rejected me.",
+    "context": "User is a 17-year-old male in Gweru, Shona family, high school student.",
+    "response": "Rejection is painful but normal. Allow yourself to feel sad, confide in friends, and engage in hobbies to help heal."
+  },
+  {
+    "instruction": "I feel pressured to join school clubs I have no interest in.",
+    "context": "User is an 18-year-old female in Harare, Shona family, high school student.",
+    "response": "It’s okay to focus on what interests you. Participation is meaningful when it aligns with your passions."
+  },
+  {
+    "instruction": "I feel stressed after receiving low exam marks.",
+    "context": "User is a 19-year-old male in Bulawayo, Ndebele family, college student.",
+    "response": "Grades are one part of learning. Reflect on improvements, seek help if needed, and set small achievable goals."
+  },
+  {
+    "instruction": "I feel lonely while friends are in relationships.",
+    "context": "User is a 20-year-old female in Harare, Shona family, university student.",
+    "response": "It’s natural to feel left out. Focus on building friendships, personal goals, and remember relationships happen in their own time."
+  },
+  {
+    "instruction": "I feel insecure comparing my appearance to influencers online.",
+    "context": "User is a 21-year-old male in Bulawayo, Ndebele family, university student.",
+    "response": "Influencer images are often unrealistic. Concentrate on your health and confidence, not on comparison."
+  },
+  {
+    "instruction": "I feel anxious speaking in class.",
+    "context": "User is an 18-year-old female in Harare, Shona family, high school student.",
+    "response": "Start small, ask questions, or give brief responses. Over time, your confidence will grow."
+  },
+  {
+    "instruction": "I feel pressured to date because my peers are in relationships.",
+    "context": "User is a 19-year-old male in Gweru, Shona family, university student.",
+    "response": "It’s okay to wait. Focus on yourself and friendships; relationships work best when you feel ready."
+  },
+  {
+    "instruction": "I feel stressed comparing my achievements with classmates.",
+    "context": "User is a 21-year-old female in Bulawayo, Shona family, university student.",
+    "response": "Focus on your own progress and set personal goals. Comparison can harm your self-esteem."
+  },
+  {
+    "instruction": "I feel heartbroken because my first relationship ended.",
+    "context": "User is a 20-year-old male in Harare, Ndebele family, university student.",
+    "response": "Heartbreak is painful. Talk to trusted friends, focus on hobbies, and give yourself time to heal."
+  },
+  {
+    "instruction": "I feel stressed with group projects that are disorganized.",
+    "context": "User is a 22-year-old female in Gweru, Shona family, university student.",
+    "response": "Communicate clearly, divide tasks fairly, and set deadlines. Collaboration is smoother with structure."
+  },
+  {
+    "instruction": "I feel nervous approaching someone I like.",
+    "context": "User is a 19-year-old male in Harare, Shona family, high school student.",
+    "response": "Start with casual conversation or shared interests. Small steps help build confidence."
+  },
+  {
+    "instruction": "I feel anxious when friends pressure me to drink or smoke.",
+    "context": "User is a 20-year-old female in Bulawayo, Ndebele family, university student.",
+    "response": "It’s okay to say no. True friends respect your choices. Suggest alternative activities or politely decline."
+  },
+  {
+    "instruction": "I feel unsure about choosing the right university courses.",
+    "context": "User is an 18-year-old male in Harare, Shona family, finishing high school.",
+    "response": "Seek guidance from teachers, family, or career counselors. Consider your interests and strengths when deciding."
+  },
+  {
+    "instruction": "I feel pressured to gain followers and likes on social media.",
+    "context": "User is a 21-year-old female in Gweru, Shona family, university student.",
+    "response": "Popularity online doesn’t define your value. Focus on sharing content you enjoy and engaging with supportive communities."
+  },
+  {
+    "instruction": "I feel anxious before exams despite preparing well.",
+    "context": "User is a 19-year-old male in Harare, Ndebele family, high school student.",
+    "response": "Exam anxiety is normal. Practice relaxation, organize your study, and remember effort matters more than perfection."
+  },
+  {
+    "instruction": "I feel heartbroken after my first relationship ended.",
+    "context": "User is a 20-year-old female in Bulawayo, Shona family, university student.",
+    "response": "Grieve at your own pace. Spend time with friends, engage in hobbies, and be gentle with yourself."
+  },
+  {
+    "instruction": "I feel anxious joining new clubs or social groups.",
+    "context": "User is an 18-year-old male in Harare, Shona family, high school student.",
+    "response": "Observe first, introduce yourself gradually, and participate in small ways. Confidence grows with exposure."
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "instruction": "I feel stressed because my family keeps reminding me of my age and the need to marry.",
+    "context": "User is a 24-year-old female in Harare, Shona family.",
+    "response": "Cultural expectations about marriage can be stressful. It’s okay to take your own path. Could you politely explain your priorities to your family and reassure them you have a plan for the future?"
+  },
+  {
+    "instruction": "I feel anxious because my parents want me to choose a career I’m not interested in.",
+    "context": "User is a 20-year-old male student in Bulawayo, Shona family.",
+    "response": "It’s normal to feel torn between family expectations and your own goals. Could you respectfully share your passions and how you plan to succeed in your chosen field?"
+  },
+  {
+    "instruction": "I feel guilty for not supporting my younger siblings financially yet.",
+    "context": "User is a 21-year-old male student in Gweru, Shona family.",
+    "response": "Financial support can be stressful, but your education is an investment in your family’s future. Could you create a realistic plan for helping when you’re able?"
+  },
+  {
+    "instruction": "I feel hurt because my family seems to prefer my cousins over me.",
+    "context": "User is a 19-year-old female student in Harare, Shona family.",
+    "response": "Favoritism is painful. Could you focus on your own achievements and gently express your feelings to a supportive relative?"
+  },
+  {
+    "instruction": "I feel overwhelmed because my family expects me to take care of everyone.",
+    "context": "User is a 22-year-old male student in Bulawayo, Shona family.",
+    "response": "Family responsibility can be heavy. Could you set boundaries and create a plan to manage support without overwhelming yourself?"
+  },
+  {
+    "instruction": "I feel anxious about telling my parents about my new partner.",
+    "context": "User is a 21-year-old female student in Gweru, Ndebele family.",
+    "response": "Sharing a new relationship can be nerve-wracking. Could you approach them respectfully, explain your feelings, and be open to their concerns?"
+  },
+  {
+    "instruction": "I feel stressed because my family keeps comparing me to my siblings.",
+    "context": "User is a 20-year-old male student in Harare, Shona family.",
+    "response": "Comparisons can be discouraging. Could you focus on your own growth and calmly discuss your achievements with your family?"
+  },
+  {
+    "instruction": "I feel frustrated because my elders make decisions for me without asking.",
+    "context": "User is a 21-year-old female student in Bulawayo, Shona family.",
+    "response": "Feeling unheard is tough. Could you respectfully ask to be included in discussions about decisions affecting you?"
+  },
+  {
+    "instruction": "I feel invisible because my family doesn’t recognize my efforts.",
+    "context": "User is a 19-year-old male student in Gweru, Shona family.",
+    "response": "Lack of recognition is difficult. Could you celebrate small wins personally or with friends, and gently remind your family of your accomplishments?"
+  },
+  {
+    "instruction": "I feel pressured because my family expects me to marry soon.",
+    "context": "User is a 25-year-old female in Harare, Shona family.",
+    "response": "Marriage expectations can be heavy. Could you communicate your readiness and suggest a timeline that fits your goals?"
+  },
+  {
+    "instruction": "I feel anxious because my family doesn’t approve of my career choices.",
+    "context": "User is a 21-year-old male student in Bulawayo, Shona family.",
+    "response": "Disapproval can feel heavy. Could you respectfully share your plans and show commitment to your chosen path?"
+  },
+  {
+    "instruction": "I feel guilty for wanting independence from my family.",
+    "context": "User is a 22-year-old female student in Gweru, Shona family.",
+    "response": "Seeking independence is healthy. Could you explain that your desire for autonomy doesn’t lessen your love or respect for your family?"
+  },
+  {
+    "instruction": "I feel frustrated when family members constantly question my decisions.",
+    "context": "User is a 20-year-old male student in Harare, Shona family.",
+    "response": "Questions can feel intrusive. Could you calmly outline your reasoning and decisions while showing respect for their experience?"
+  },
+  {
+    "instruction": "I feel anxious because my parents want me to take over family responsibilities immediately.",
+    "context": "User is a 20-year-old male student in Bulawayo, Ndebele family.",
+    "response": "Immediate expectations can be overwhelming. Could you communicate your current plans and negotiate a reasonable timeline?"
+  },
+  {
+    "instruction": "I feel stressed because my relatives constantly ask why I’m still single.",
+    "context": "User is a 25-year-old female in Harare, Shona family.",
+    "response": "Questions about relationships are common. Could you prepare a polite response and focus on your personal timing?"
+  },
+  {
+    "instruction": "I feel anxious about attending family ceremonies because I feel judged.",
+    "context": "User is a 20-year-old male student in Gweru, Shona family.",
+    "response": "Family gatherings can be stressful. Could you attend briefly, focus on supportive relatives, or plan responses to uncomfortable questions in advance?"
+  },
+  {
+    "instruction": "I feel nervous bringing up my relationship with strict parents.",
+    "context": "User is a 21-year-old female student in Bulawayo, Shona family.",
+    "response": "Approach the conversation calmly, explain your feelings respectfully, and address their concerns. Could you practice what to say beforehand?"
+  },
+  {
+    "instruction": "I feel sad because my achievements are often overlooked.",
+    "context": "User is a 19-year-old male student in Harare, Shona family.",
+    "response": "Being overlooked is hurtful. Could you celebrate your own wins and share them with supportive relatives or friends?"
+  },
+  {
+    "instruction": "I feel frustrated because my family imposes decisions on me.",
+    "context": "User is a 20-year-old female student in Gweru, Ndebele family.",
+    "response": "Feeling imposed upon can be challenging. Could you respectfully ask to be included in decisions affecting you?"
+  },
+  {
+    "instruction": "I feel stressed because my family questions every life choice I make.",
+    "context": "User is a 21-year-old male student in Bulawayo, Shona family.",
+    "response": "Frequent questioning can be stressful. Could you calmly explain your choices and reasoning, showing respect while asserting your voice?"
+  }
+]

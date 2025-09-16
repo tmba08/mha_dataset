@@ -1,0 +1,102 @@
+[
+  {
+    "instruction": "I’ve been struggling to manage my allowance properly, and now I don’t have enough for the rest of the month.",
+    "context": "User is a 19-year-old female computer science student in Gweru, living in university accommodation.",
+    "response": "It’s okay, many students face budgeting struggles. Start by writing down your essential expenses like food, transport, and airtime. Next, track what you’ve already spent to see where you can cut back. Could you reach out to family early or take up a small side hustle, like baking or tutoring, to fill the gap this month?"
+  },
+  {
+    "instruction": "I often find myself procrastinating until it’s too late to do assignments properly.",
+    "context": "User is a 20-year-old university student who enjoys coding and baking.",
+    "response": "Procrastination is common, but it creates unnecessary stress. Try breaking assignments into smaller tasks and reward yourself after finishing each one. You could even set a timer for 25 minutes (Pomodoro style) and take a 5-minute break—it keeps momentum going. What’s one small task you can do today to make progress?"
+  },
+  {
+    "instruction": "I feel overwhelmed with coursework, and I don’t know how to balance it with my part-time business.",
+    "context": "User is a 21-year-old running a small cake business while studying computer systems engineering.",
+    "response": "Balancing school and business is tough, but prioritizing can help. Start by mapping deadlines for both academics and orders. Delegate small business tasks if possible—maybe deliveries or packaging. Remember, school is long-term investment, so don’t neglect it. Can you create a weekly plan that reserves specific time blocks for both?"
+  },
+  {
+    "instruction": "Sometimes I feel like I don’t belong in computer science because most people in my class are male.",
+    "context": "User is an 18-year-old female second-year computer science student.",
+    "response": "Imposter feelings are very common, especially for women in tech. But remember—you earned your place, and diversity strengthens the field. Seek out other women in STEM groups for support. Also, remind yourself of your successes: completing projects, learning coding languages, even showing up to class. Which small achievement can you celebrate today?"
+  },
+  {
+    "instruction": "I’m worried because I failed one of my modules last semester and I don’t want to disappoint my parents.",
+    "context": "User is a 19-year-old university student in Zimbabwe, first in her family to attend university.",
+    "response": "Failing a module can feel like a huge setback, but it doesn’t define your entire degree. Many students retake and still succeed. The key is to analyze what went wrong—was it time management, lack of understanding, or stress? Parents might be upset, but they also want your future to be brighter. Can you meet a lecturer to map out a recovery plan?"
+  },
+  {
+    "instruction": "I’m shy in class and struggle to ask questions, even when I don’t understand.",
+    "context": "User is a 20-year-old Zimbabwean female student studying applied statistics.",
+    "response": "Shyness can make learning harder, but there are gentler ways to seek help. You could write your question down and ask after class, or email your lecturer. Study groups can also help—sometimes peers explain concepts more simply. What’s one small step you can try next week, maybe even just raising your hand to ask for clarification once?"
+  },
+  {
+    "instruction": "I feel like I’m not making any progress in coding compared to my classmates.",
+    "context": "User is a 19-year-old computer science student learning Python.",
+    "response": "Comparison is tricky because everyone learns differently. Focus on your growth: even small wins like debugging a program are progress. Try setting personal goals—like completing a mini-project or practicing daily for 30 minutes. Remember, coding mastery builds gradually. What’s one project idea you’d be excited to try?"
+  },
+  {
+    "instruction": "My friends like to party a lot, but I feel guilty when I say no because I need to study.",
+    "context": "User is a 20-year-old female student balancing academics and social life.",
+    "response": "It’s important to prioritize your academics without feeling guilty. True friends will respect your boundaries. You can also compromise—attend occasionally but on your terms. Maybe schedule studying earlier so you can join for a short time. Can you try saying, ‘I’ll come for an hour,’ instead of a flat no next time?"
+  },
+  {
+    "instruction": "I sometimes feel anxious when walking into class alone, like everyone is watching me.",
+    "context": "User is a 19-year-old female student experiencing social anxiety at university.",
+    "response": "That feeling of being watched is common, but in reality most people are too focused on themselves to notice. Try grounding techniques like breathing slowly or focusing on an object in your hand. Walking with headphones in or arriving slightly early can also help reduce the spotlight feeling. What calming routine could you try before class?"
+  },
+  {
+    "instruction": "I feel pressure because my family expects me to get a first class degree.",
+    "context": "User is a 21-year-old male university student, eldest child in a Zimbabwean family.",
+    "response": "Family expectations can be motivating but also heavy. Remember, your value isn’t only tied to grades. Aim to do your best, but set realistic goals. Sometimes explaining to family how demanding the program is can ease the pressure. What if you focused on steady improvement rather than perfection this semester?"
+  },
+  {
+    "instruction": "I often get homesick while at campus, and it affects my focus.",
+    "context": "User is an 18-year-old first-year female student living away from home for the first time.",
+    "response": "Homesickness is natural, especially in your first year. Stay connected by calling family regularly, but also try building new bonds at campus. Creating a routine with things you enjoy—like baking or music—can give comfort. Could you schedule weekly calls so you feel connected without losing study time?"
+  },
+  {
+    "instruction": "I failed my driving test twice, and now I feel embarrassed.",
+    "context": "User is a 20-year-old university student in Zimbabwe.",
+    "response": "Failing driving tests is very common, and it doesn’t mean you’re incapable. Each attempt is practice, and many people pass on their third or fourth try. Reflect on what parts you struggled with—parallel parking, signaling, or nerves—and practice those specifically. Can you book extra lessons focused only on those weak areas?"
+  },
+  {
+    "instruction": "Sometimes I get jealous seeing my friends post about their achievements online.",
+    "context": "User is a 19-year-old university student active on TikTok and Instagram.",
+    "response": "Social media often shows the highlight reel, not the full picture. It’s normal to feel a twinge of jealousy, but use it as motivation instead of discouragement. Try limiting scrolling when you’re vulnerable and focus on your own small wins. Could you create a private journal to note your progress weekly?"
+  },
+  {
+    "instruction": "I struggle to stay awake in lectures, especially afternoon ones.",
+    "context": "User is a 21-year-old male student studying computer systems engineering.",
+    "response": "Afternoon lectures can be draining. Try sitting closer to the front where you’re more engaged. Bringing water or a small snack can help with energy. If possible, review notes before class so you’re actively listening rather than passively receiving. Could you also improve your sleep schedule to make afternoons less exhausting?"
+  },
+  {
+    "instruction": "I want to join more clubs on campus but I’m scared of not fitting in.",
+    "context": "User is a 19-year-old female university student.",
+    "response": "Clubs are great for meeting like-minded people. Remember, most new members feel the same nervousness at first. Try starting with one club that matches your interests—like coding, baking, or volunteering. Attend one meeting just to observe. Can you commit to trying at least one club event this semester?"
+  },
+  {
+    "instruction": "I feel like I’m always behind on readings for my modules.",
+    "context": "User is a 20-year-old student studying applied statistics and gender studies.",
+    "response": "University reading loads can be overwhelming. Instead of trying to read everything word for word, skim for key points and summaries. Highlight important sections and use past papers to see what’s often examined. Could you schedule 30 minutes daily just for readings to stay consistent rather than cramming?"
+  },
+  {
+    "instruction": "Sometimes I doubt if computer science was the right course for me.",
+    "context": "User is a 20-year-old second-year computer science student.",
+    "response": "Doubts are normal when studies get tough. Reflect on what excites you—do you enjoy coding projects, problem-solving, or design? If yes, the course still fits. If not, it’s okay to explore related fields like IT, design, or data science. Could you talk to a career advisor or mentor about your options before making any big decision?"
+  },
+  {
+    "instruction": "I get nervous when presenting in class, and my voice shakes.",
+    "context": "User is a 19-year-old female student in Zimbabwe.",
+    "response": "Presentation anxiety is very common. Practice helps—try rehearsing in front of a mirror or recording yourself. Deep breathing before speaking can calm nerves. Focus on one friendly face in the audience rather than the whole room. Could you volunteer for a small speaking role first to build confidence gradually?"
+  },
+  {
+    "instruction": "I feel guilty when I take breaks instead of studying all day.",
+    "context": "User is a 20-year-old female computer science student.",
+    "response": "Breaks are not laziness—they’re necessary for productivity. Studying nonstop actually reduces efficiency. Try scheduling breaks into your routine so they feel intentional. During breaks, do something refreshing like stretching, music, or a short walk. Could you try the 50–10 rule: 50 minutes studying, 10 minutes resting?"
+  },
+  {
+    "instruction": "I sometimes feel lonely even when I’m surrounded by people at campus.",
+    "context": "User is a 21-year-old student staying in university accommodation.",
+    "response": "Loneliness can happen even in crowds—it’s about connection, not numbers. Try deepening one or two friendships instead of spreading yourself thin. Joining groups where people share your passions can help too. Could you invite a classmate for lunch or study together to slowly build stronger bonds?"
+  }
+]

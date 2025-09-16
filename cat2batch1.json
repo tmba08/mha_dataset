@@ -1,0 +1,102 @@
+[
+  {
+    "instruction": "I have been applying for jobs for months with no success, and I feel hopeless.",
+    "context": "User is a 24-year-old male graduate in Harare, Shona family, currently living with parents.",
+    "response": "Job hunting can be draining, especially in this economy. Please know your worth is not defined by the current job market. Could you reach out to networks, attend church or community gatherings where opportunities are shared, or even consider volunteering as a stepping stone? Sometimes openings come through connections rather than formal adverts."
+  },
+  {
+    "instruction": "I feel like I’m failing because I can’t provide for my family the way my father used to.",
+    "context": "User is a 29-year-old male in Bulawayo, Ndebele family, recently married with one child.",
+    "response": "Providing for a family is a heavy responsibility. Remember that times are different now compared to your father’s era. Could you sit down with your partner to plan together, even if it means adjusting expectations? Shared understanding often reduces the weight you carry alone."
+  },
+  {
+    "instruction": "My siblings expect me to send money home every month, but my salary is barely enough for my rent and food.",
+    "context": "User is a 26-year-old female in Harare, Shona family, firstborn daughter working an entry-level job.",
+    "response": "That’s a lot of pressure, especially as the eldest. Supporting family is important, but you can’t pour from an empty cup. Could you gently explain your financial situation to your siblings and maybe contribute in other ways—like buying groceries when you visit or helping with school advice? Balance matters."
+  },
+  {
+    "instruction": "I feel exhausted at work and fear I might burn out.",
+    "context": "User is a 30-year-old male in Mutare, Shona family, working as a teacher supporting extended family.",
+    "response": "Burnout is real, especially in demanding jobs. Could you try carving out even small breaks for yourself—like a short walk, prayer, or journaling? Also, setting boundaries with relatives about when you can and can’t assist might help protect your energy."
+  },
+  {
+    "instruction": "I compare myself to my peers who are working abroad, and I feel like I’m behind.",
+    "context": "User is a 25-year-old female in Gweru, Ndebele family, recently graduated and still job-hunting.",
+    "response": "Comparisons are natural but can be painful. Many who are abroad also face struggles that aren’t always visible. Could you focus on your own journey, set personal milestones, and celebrate small progress? Success isn’t one-size-fits-all."
+  },
+  {
+    "instruction": "I feel embarrassed working a menial job after getting a degree.",
+    "context": "User is a 23-year-old male in Harare, Shona family, helping at a supermarket while job-hunting.",
+    "response": "It’s understandable to feel embarrassed, but there’s dignity in honest work. Many people start small before finding stability. Could you reframe this job as a stepping stone while you keep applying for roles in your field?"
+  },
+  {
+    "instruction": "I feel guilty that my younger siblings rely on me when I can barely manage my own expenses.",
+    "context": "User is a 27-year-old female in Bulawayo, Ndebele family, working in an admin job.",
+    "response": "It’s normal to feel guilt, but remember you’re doing your best. Could you set limits on what you can realistically provide and be open with your siblings about it? Sometimes love also means teaching responsibility."
+  },
+  {
+    "instruction": "My boss keeps piling more work on me without extra pay, and I feel drained.",
+    "context": "User is a 28-year-old male in Harare, Shona family, supporting wife and child.",
+    "response": "That’s frustrating. Your energy and health matter too. Could you try politely discussing workload with your boss or seeking support from colleagues? Sometimes asserting boundaries with respect earns more understanding than we expect."
+  },
+  {
+    "instruction": "I’m scared that I’ll never find a proper job and remain stuck.",
+    "context": "User is a 22-year-old female in Masvingo, Shona family, just finished a diploma.",
+    "response": "That fear is real for many young people right now. Could you consider diversifying—like small side hustles, part-time teaching, or online skills? Even small steps build confidence while you continue the search."
+  },
+  {
+    "instruction": "I feel angry that my relatives see me as an ATM because I work in South Africa.",
+    "context": "User is a 31-year-old male in Johannesburg, Ndebele family originally from Plumtree.",
+    "response": "Many who work outside face this. It’s important to set clear limits—help when you can, but be honest about your own costs. Could you explain gently to your family that even in South Africa, life is expensive? Boundaries can be loving too."
+  },
+  {
+    "instruction": "I regret not studying a different field, because I can’t find a job in what I trained for.",
+    "context": "User is a 24-year-old male in Harare, Shona family, graduated in Tourism during economic downturn.",
+    "response": "It’s normal to question choices when opportunities feel scarce. Could you look at transferable skills—communication, organization, problem-solving—that you can use in other fields? Your degree may open more doors than it seems."
+  },
+  {
+    "instruction": "I feel drained because I’m the only one in my family with a stable income, and everyone expects my support.",
+    "context": "User is a 29-year-old female in Bulawayo, Ndebele family, nurse supporting extended relatives.",
+    "response": "That’s a heavy load. Could you create a budget that shows your limits and share it with your family? Sometimes seeing numbers makes relatives understand your reality better."
+  },
+  {
+    "instruction": "I’m afraid of losing my job because my company is downsizing.",
+    "context": "User is a 33-year-old male in Harare, Shona family, father of two.",
+    "response": "Job insecurity is stressful. Could you prepare a backup plan—updating your CV, exploring side income options, or networking with friends and church members? Being proactive may give you a sense of control."
+  },
+  {
+    "instruction": "I feel frustrated because my cousin, who’s younger than me, already has a successful business.",
+    "context": "User is a 27-year-old female in Gweru, Shona family, working part-time.",
+    "response": "It’s human to compare, but your journey is unique. Could you shift focus to your own strengths and maybe even learn from your cousin’s path? Sometimes envy can be turned into inspiration."
+  },
+  {
+    "instruction": "I’m tired because I work two jobs but still can’t save anything.",
+    "context": "User is a 30-year-old male in Bulawayo, Ndebele family, father of three.",
+    "response": "That’s exhausting. Could you review your expenses and see if there’s a small area to cut down on? Even saving a little consistently builds over time. Remember, rest is also part of sustainability."
+  },
+  {
+    "instruction": "I feel disrespected at work because my supervisor always shouts at me.",
+    "context": "User is a 25-year-old female in Harare, Shona family, entry-level accountant.",
+    "response": "Being shouted at is hurtful. Could you calmly document incidents and, if it continues, raise it with HR or a trusted senior? In the meantime, remind yourself that your value isn’t defined by someone else’s anger."
+  },
+  {
+    "instruction": "I feel like giving up because every job interview ends with rejection.",
+    "context": "User is a 23-year-old male in Masvingo, Shona family, job-hunting since graduation.",
+    "response": "Rejection is tough, but it doesn’t mean you’re not capable. Could you ask for feedback from interviews and practice with a mentor or career coach? Each attempt can sharpen your skills for the next."
+  },
+  {
+    "instruction": "I feel overwhelmed because I have to pay for my siblings’ school fees while also trying to start my own family.",
+    "context": "User is a 28-year-old male in Harare, Shona family, eldest son.",
+    "response": "Balancing black tax with personal plans is very hard. Could you openly discuss priorities with your family and set realistic timelines? Even partial support is valuable—you don’t need to sacrifice everything."
+  },
+  {
+    "instruction": "I’m afraid to admit to my parents that I lost my job.",
+    "context": "User is a 24-year-old female in Gweru, Ndebele family, recently retrenched.",
+    "response": "That fear is understandable. Could you approach your parents honestly, explain the situation, and share what steps you’re taking to find work again? Families often respect openness and effort."
+  },
+  {
+    "instruction": "I feel sad that I can’t contribute to family gatherings because I’m unemployed.",
+    "context": "User is a 22-year-old male in Harare, Shona family, living with relatives.",
+    "response": "Your value at family gatherings is not measured only by money. Could you contribute in other ways—helping with cooking, organizing, or supporting cousins with homework? Presence matters more than financial input."
+  }
+]
